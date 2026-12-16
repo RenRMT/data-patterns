@@ -3,28 +3,16 @@ layout: default
 title: Data patterns
 ---
 <header class="page-head">
-  <p class="eyebrow"><span class="mark" aria-hidden="true"></span>Catalogue</p>
-  <h1 style="margin-top:8px">Data patterns</h1>
+  <h1>Data patterns</h1>
   <p class="lead">
     Data patterns are named and reusable solutions to recurring problems in how
     data is structured, moved, trusted, and looked after. They outline proven ways
     to organise data and information.
   </p>
-</header>
-
-<div class="prose" style="margin-top:18px">
-  <p>
-    In contrast to the code patterns this catalogue is modeled after, data generally outlives
-    the code around it. While a poor code pattern can often be refactored in short time, a poor data
-    pattern can spread into every table, report and integration. Picking the right data pattern early
-    can prevent this.
-
-    These patterns are not recipes, and you should not just copy and paste all of
-    them into your datasets.  Apply the patterns in proportion to what is at stake:
-    <a href="{{ '/guides/how-much-is-enough/' | relative_url }}">How much is enough</a>
-    says which ones you need for a one-off analysis and which ones for a donor report.
+  <p class="section-desc" style="margin-top:12px">
+    New to the idea? Read <a href="{{ '/guides/smells-and-patterns/' | relative_url }}">What are data smells and patterns?</a>
   </p>
-</div>
+</header>
 
 <input class="filter" type="search" data-filter placeholder="Filter by name, symptom or search term" aria-label="Filter patterns">
 
@@ -33,7 +21,6 @@ title: Data patterns
 <section class="section" id="{{ g.id }}" data-filter-group>
   <div class="section-head">
     <h2>{{ g.title }}</h2>
-    <span class="meta">Group {{ g.letter }} · patterns {{ items.first.order }} to {{ items.last.order }}</span>
   </div>
   <p class="section-desc">{{ g.description }}</p>
   <div class="grid">

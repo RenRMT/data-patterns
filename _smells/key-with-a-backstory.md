@@ -5,12 +5,9 @@ icon: key-with-a-backstory
 category: identity
 order: 17
 symptom: The first two letters tell you the country.
-aka: [Smart key, Intelligent key, Composite code]
-search: [smart key, intelligent key, surrogate key, composite key, key parsing, natural key]
+search: [smart key, intelligent key, composite code, surrogate key, composite key, key parsing, natural key]
 patterns: [master-list]
 ---
-
-`NL-SALES-2023-0042`. Each part means something: the country, the department, the year, a sequence number. The ID doubles as a description.
 
 ## Signs and symptoms
 

@@ -5,12 +5,9 @@ icon: numbered-twins
 category: shape
 order: 4
 symptom: What do we do with the fourth phone number?
-aka: [Repeating groups]
 search: [repeating groups, first normal form, one-to-many relationship, child table, unpivot]
 patterns: [plain-table, grain-statement]
 ---
-
-`phone1`, `phone2`, `phone3`. `contact_a` to `contact_e`. `child_1_age`, `child_2_age`. The same kind of value gets a row of numbered columns.
 
 ## Signs and symptoms
 

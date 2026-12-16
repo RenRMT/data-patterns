@@ -5,12 +5,9 @@ icon: forced-guess
 category: intake
 order: 36
 symptom: I had to put something in.
-aka: [Mandatory field without an escape, Plausible filler]
-search: [required fields, missing data, survey design, forced response, placeholder values, data entry validation, satisficing]
+search: [mandatory field without an escape, plausible filler, required fields, missing data, survey design, forced response, placeholder values, data entry validation, satisficing]
 patterns: [handshake-agreement]
 ---
-
-The form will not submit until every field is filled, and offers no option for "unknown", "not applicable" or "prefer not to say". So people enter something.
 
 ## Signs and symptoms
 

@@ -5,12 +5,9 @@ icon: amnesia-update
 category: process
 order: 24
 symptom: What was the status before it was closed?
-aka: [Destructive update, Overwrite in place]
-search: [slowly changing dimension, SCD type 2, event sourcing, change data capture, audit log, temporal table, append-only]
+search: [destructive update, overwrite in place, slowly changing dimension, SCD type 2, event sourcing, change data capture, audit log, temporal table, append-only]
 patterns: [freeze-frame, untouched-original]
 ---
-
-A status changes from `open` to `closed` by typing over it. A partner's region is updated in place. The current value is right, and what it used to be is gone.
 
 ## Signs and symptoms
 

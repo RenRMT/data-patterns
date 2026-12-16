@@ -5,12 +5,9 @@ icon: asking-for-the-answer
 category: intake
 order: 34
 symptom: Just ask them for the total.
-aka: [Collecting derived data, Age instead of date of birth]
-search: [atomic data, derived data, raw vs aggregated collection, data collection design, disaggregation, lowest level of detail]
+search: [age instead of date of birth, atomic data, derived data, raw vs aggregated collection, data collection design, disaggregation, lowest level of detail]
 patterns: [single-home, define-once]
 ---
-
-The form asks for age instead of date of birth, a total instead of its parts, a percentage instead of numerator and denominator, "eligible: yes/no" instead of the facts that decide eligibility.
 
 ## Signs and symptoms
 

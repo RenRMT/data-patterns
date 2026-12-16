@@ -5,12 +5,9 @@ icon: totals-in-the-crowd
 category: shape
 order: 6
 symptom: Why does this add up to double?
-aka: [Mixed grain, Subtotals among the data]
-search: [mixed granularity, grain, subtotal rows, double counting, aggregate vs detail, fact table grain]
+search: [mixed grain, grain, subtotal rows, double counting, aggregate vs detail, fact table grain]
 patterns: [grain-statement, plain-table]
 ---
-
-Detail rows and total rows share one table: a bold subtotal every ten lines and a grand total at the bottom, or monthly and annual figures in the same column.
 
 ## Signs and symptoms
 

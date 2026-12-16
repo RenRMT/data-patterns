@@ -5,11 +5,8 @@ icon: single-home
 group: move
 order: 5
 tier: 2
-guarantee: Every fact has one place where it is entered and corrected.
 symptom: The two trackers don't agree.
 question: Is each fact typed in once, in one place?
-first_step: Pick one fact that is typed more than once, name its home, and replace the other copies with a link or query.
-aka: [One version of the truth]
 search: [system of record, single source of truth, source system, data entry at source, golden record]
 ---
 

@@ -5,12 +5,9 @@ icon: seeing-double
 category: identity
 order: 19
 symptom: Is that the same household, or just a similar one?
-aka: [Undefined duplicates, Double submissions]
-search: [deduplication, business key, uniqueness constraint, duplicate detection, idempotency, record linkage, survivorship]
+search: [undefined duplicates, double submissions, deduplication, business key, uniqueness constraint, duplicate detection, idempotency, record linkage, survivorship]
 patterns: [grain-statement, tripwire]
 ---
-
-Two rows look alike. Are they one thing recorded twice, or two things that resemble each other? Nobody can say, because nobody has defined what makes two rows the same row.
 
 ## Signs and symptoms
 

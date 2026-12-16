@@ -5,12 +5,9 @@ icon: magic-hands
 category: process
 order: 22
 symptom: And then someone just fixes the region codes.
-aka: [Manual step in the middle, Paste as values, Untracked correction]
-search: [manual intervention, reproducibility, human in the loop, key person dependency, bus factor, audit trail, mapping table]
+search: [manual step in the middle, paste as values, untracked correction, manual intervention, reproducibility, human in the loop, key person dependency, bus factor, audit trail, mapping table]
 patterns: [push-button-rerun, data-here-logic-there]
 ---
-
-Somewhere between the source and the report, a person does something by hand: fixes codes, deletes test rows, pastes values over formulas, corrects "that one line that was wrong". It works because that person knows what to do.
 
 ## Signs and symptoms
 

@@ -5,12 +5,9 @@ icon: name-tag-key
 category: identity
 order: 16
 symptom: She got married, so now she's in there twice.
-aka: [Unstable key, Natural key, No key at all]
-search: [surrogate key, natural key, primary key, key stability, unique identifier, UUID, entity resolution]
+search: [unstable key, natural key, no key at all, surrogate key, primary key, key stability, unique identifier, UUID, entity resolution]
 patterns: [master-list]
 ---
-
-Rows are identified by an e-mail address, a person's name, an organisation's name or a phone number. Or by nothing at all: the row number is the only way to point at a record.
 
 ## Signs and symptoms
 

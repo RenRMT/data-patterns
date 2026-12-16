@@ -5,12 +5,9 @@ icon: which-clock
 category: meaning
 order: 14
 symptom: Was that our time or their time?
-aka: [Ambiguous timestamp, Time zone confusion]
-search: [UTC, time zone, daylight saving time, timestamp with time zone, event time vs processing time, ISO 8601]
+search: [ambiguous timestamp, UTC, time zone, daylight saving time, timestamp with time zone, event time vs processing time, ISO 8601]
 patterns: [data-map, handshake-agreement]
 ---
-
-`2026-03-29 02:30`. Local time or UTC? In Amsterdam that minute did not exist, because the clocks went forward. And is it the moment the thing happened, or the moment someone recorded it?
 
 ## Signs and symptoms
 

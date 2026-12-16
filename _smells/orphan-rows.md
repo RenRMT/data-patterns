@@ -5,12 +5,9 @@ icon: orphan-rows
 category: identity
 order: 20
 symptom: Some rows just drop out of the report.
-aka: [Broken references, Dangling codes]
-search: [referential integrity, foreign key, orphan records, anti join, inner join data loss, unknown member]
+search: [broken references, dangling codes, referential integrity, foreign key, orphan records, anti join, inner join data loss, unknown member]
 patterns: [master-list, tripwire]
 ---
-
-A report row points at a site code, department or client that appears in no master list. The reference leads nowhere.
 
 ## Signs and symptoms
 

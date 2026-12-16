@@ -5,11 +5,8 @@ icon: freeze-frame
 group: trust
 order: 12
 tier: 3
-guarantee: Any past report can be reproduced, and any change since then can be explained.
 symptom: Why is Q2 different now?
 question: Is a dated, read-only copy saved of everything you report?
-first_step: At the next submission, save the report and the exact data behind it in a dated, read-only folder.
-aka: [Snapshot, Cut-off date]
 search: [snapshot, point-in-time, time travel, slowly changing dimension, SCD type 2, event log, restatement, reporting cut-off, audit trail]
 ---
 

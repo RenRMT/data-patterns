@@ -6,8 +6,8 @@ A plain-language, tool-agnostic catalogue of 36 data smells and 16 data patterns
 
 | Path | What it holds |
 | --- | --- |
-| `_smells/` | One Markdown file per smell. Front matter: `title`, `plain`, `icon`, `category`, `order`, `symptom`, `aka`, `search`, `patterns` (slugs of the patterns that treat it) |
-| `_patterns/` | One Markdown file per pattern. Front matter: `title`, `plain`, `icon`, `group`, `order`, `tier`, `guarantee`, `symptom`, `question` (self-assessment), `first_step`, `aka`, `search` |
+| `_smells/` | One Markdown file per smell. Front matter: `title`, `plain`, `icon`, `category`, `order`, `symptom`, `search` (shown as "Related terms", including alternative names), `patterns` (slugs of the patterns that treat it). `plain` is shown on cards and in the page description, not on the smell page itself. The body starts at `## Signs and symptoms`, without an introduction |
+| `_patterns/` | One Markdown file per pattern. Front matter: `title`, `plain`, `icon`, `group`, `order`, `tier`, `symptom`, `question` (shown, grouped by `tier`, in `guides/self-assessment.html`, titled "How much is enough?"), `search` (shown as "Related terms", including alternative names). `plain` is shown on cards and in the page description, not on the pattern page itself |
 | `_data/icons.yml` | One icon per smell and pattern: the inside of a 48 x 48 SVG, keyed by slug |
 | `_data/smell_categories.yml`, `_data/pattern_groups.yml` | The five smell families and four pattern groups |
 | `guides/`, `sources.md` | Supporting pages |

@@ -5,12 +5,9 @@ icon: safety-net
 group: care
 order: 15
 tier: 2
-guarantee: Any file can be restored, and someone has proved it.
 symptom: It was on her laptop.
-question: Is the data on backed-up shared storage, and has anyone tried restoring a file?
-first_step: List where each key dataset physically lives, move anything on a personal device to the team site, and try restoring last week's version of one file.
-aka: [Backup, Shared storage]
-search: [backup, 3-2-1 backup rule, durability, disaster recovery, restore test, version history, redundancy]
+question: Is the data backed up, and has a restore been tested?
+search: [backup, shared storage, 3-2-1 backup rule, durability, disaster recovery, restore test, version history, redundancy]
 ---
 
 ## The problem

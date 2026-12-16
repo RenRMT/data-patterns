@@ -5,12 +5,9 @@ icon: silent-shift
 category: process
 order: 27
 symptom: The partner changed the template again.
-aka: [Schema drift, Unannounced change]
-search: [schema drift, schema evolution, breaking change, data contract, schema validation, backward compatibility, column positions]
+search: [schema drift, unannounced change, schema evolution, breaking change, data contract, schema validation, backward compatibility, column positions]
 patterns: [handshake-agreement, tripwire]
 ---
-
-A column was added, renamed or moved. A code that meant one thing now means another. Nobody announced it, and the process carried on calculating.
 
 ## Signs and symptoms
 

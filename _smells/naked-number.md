@@ -5,12 +5,9 @@ icon: naked-number
 category: meaning
 order: 11
 symptom: Is that in thousands?
-aka: [Missing unit, Unlabelled measure]
-search: [units of measure, column naming convention, data dictionary, currency conversion, semantic types, metadata]
+search: [missing unit, unlabelled measure, units of measure, column naming convention, data dictionary, currency conversion, semantic types, metadata]
 patterns: [data-map, define-once]
 ---
-
-A column called `amount`. In which currency? Gross or net? In units or in thousands? With or without tax? Kilograms or pounds? The number arrives without the information needed to use it.
 
 ## Signs and symptoms
 

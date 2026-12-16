@@ -5,12 +5,9 @@ icon: rehearsal-stage
 group: trust
 order: 13
 tier: 3
-guarantee: Users never see work in progress, and any change can be undone.
 symptom: FINAL_v3_edited.xlsx
 question: Are changes made on a copy and released only after testing?
-first_step: Stop putting version numbers in the name of one shared file, and show the team how to use version history instead.
-aka: [Working copy, Test before release]
-search: [version control, git, dev test prod environments, deployment pipeline, CI/CD, pull request, code review, change log, rollback]
+search: [working copy, test before release, version control, git, dev test prod environments, deployment pipeline, CI/CD, pull request, code review, change log, rollback]
 ---
 
 ## The problem

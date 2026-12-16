@@ -100,25 +100,15 @@ main { padding: var(--main-pad); max-width: var(--main-max); flex: 1; min-width:
 .section-head .meta, .section-head a { font: var(--fs-meta) var(--font-mono); color: var(--muted); }
 .section-head a { font: 14px var(--font-sans); color: var(--link); }
 .section-desc { margin: 0; color: var(--muted); max-width: var(--measure); font-size: 15px; }
-.bans { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; list-style: none; margin: 16px 0 0; padding: 0; }
-.bans li { background: var(--surface); border: 1px solid var(--line); border-top: 4px solid var(--brand); border-radius: var(--radius); padding: 14px 16px 16px; font-size: var(--fs-small); line-height: var(--lh-small); color: var(--muted); }
-.bans b { display: block; font: 600 var(--fs-ban)/1.1 var(--font-sans); letter-spacing: var(--tracking-ui); color: var(--heading); }
-.bans cite { display: block; margin-top: 6px; font: normal 12px var(--font-mono); }
 .filter { display: block; width: 100%; max-width: 420px; margin-top: 24px; padding: 9px 12px; font: 15px var(--font-sans); color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); }
 .filter::placeholder { color: var(--muted); }
 
 /* ---------- Item pages ---------- */
 .item-head { display: flex; gap: 24px; align-items: center; }
 .item-head h1 { margin: 8px 0 6px; }
-.plain { margin: 0; font-size: var(--fs-lead); color: var(--muted); }
-.aka { margin: 6px 0 0; font: var(--fs-meta) var(--font-mono); color: var(--muted); }
 .symptom { margin: 32px 0 0; max-width: var(--measure); }
 .symptom q { display: block; font: italic 400 24px/1.4 var(--font-serif); color: var(--heading); quotes: "“" "”"; }
 .symptom .eyebrow { margin-bottom: 6px; color: var(--muted); }
-.guarantee { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; margin: 24px 0 0; padding: 12px 0; border-top: 1px solid var(--line-strong); max-width: var(--measure); font-size: 15px; }
-.guarantee .eyebrow, .stack-label { font-size: 12px; line-height: 1.9; color: var(--ink); gap: 8px; align-self: start; }
-.guarantee .mark { background: var(--teal-6); }
-.guarantee p { margin: 0; }
 
 .stack-switch { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 20px; margin-top: 32px; border-bottom: 1px solid var(--line); max-width: var(--measure); }
 .stack-switch > span { font: 12px var(--font-mono); text-transform: uppercase; letter-spacing: var(--tracking-eyebrow); color: var(--muted); }
@@ -134,12 +124,14 @@ main { padding: var(--main-pad); max-width: var(--main-max); flex: 1; min-width:
 .stack[data-stack="databricks"]::before { content: "Databricks"; }
 .prose .stack > * { margin-top: .6em; font-size: 15px; }
 .prose .stack + .stack { margin-top: 1.4em; }
-html[data-stack="excel"] .stack:not([data-stack="excel"]),
-html[data-stack="powerbi"] .stack:not([data-stack="powerbi"]),
-html[data-stack="databricks"] .stack:not([data-stack="databricks"]) { display: none; }
+/* After a switch the selected tab already names the stack: no label, no second rule. */
+html[data-stack] .stack-switch ~ .stack { margin-top: 0; border-top: 0; }
+html[data-stack] .stack-switch ~ .stack::before { display: none; }
+/* Only filter after a switch: a page without one shows every stack. */
+html[data-stack="excel"] .stack-switch ~ .stack:not([data-stack="excel"]),
+html[data-stack="powerbi"] .stack-switch ~ .stack:not([data-stack="powerbi"]),
+html[data-stack="databricks"] .stack-switch ~ .stack:not([data-stack="databricks"]) { display: none; }
 
-.first-step { max-width: var(--measure); margin-top: var(--gap-section); padding: 18px 22px 20px; background: var(--code-bg); border-radius: var(--radius); display: flex; flex-direction: column; gap: 6px; }
-.first-step p { margin: 0; }
 .related { margin-top: var(--gap-section); }
 .related h2 { margin-bottom: 0; }
 .terms { margin-top: 16px; }
@@ -158,6 +150,7 @@ html[data-stack="databricks"] .stack:not([data-stack="databricks"]) { display: n
 .prose > * + * { margin-top: 1.1em; }
 .prose p, .prose ul, .prose ol { margin-bottom: 0; }
 .prose h2 { margin-top: 2em; display: flex; align-items: center; gap: 12px; }
+.item .prose > h2:first-child { margin-top: 0; }
 .prose h2::before { content: ""; width: 10px; height: 10px; background: var(--accent); flex: none; }
 .prose h3 { margin-top: 1.8em; margin-bottom: 0; }
 .prose ul, .prose ol { padding-left: 22px; }
@@ -181,14 +174,10 @@ ul.assess { list-style: none; padding: 0; margin: 16px 0 0; border-top: 1px soli
 .assess li { display: flex; gap: 14px; align-items: flex-start; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .assess input { width: 18px; height: 18px; margin: 4px 0 0; flex: none; accent-color: var(--brand); }
 .assess label { flex: 1; }
+.assess label a { font-size: var(--fs-small); white-space: nowrap; }
 .assess .meta { display: block; font: 12px var(--font-mono); color: var(--muted); margin-top: 2px; }
-.assess li.is-next { box-shadow: inset 3px 0 0 var(--accent); padding-left: 14px; }
-.assess-result { max-width: var(--measure); margin: 24px 0 0; padding: 14px 18px; background: var(--code-bg); border-radius: var(--radius); }
-.button { display: inline-block; margin-top: 16px; padding: 8px 16px; font: 600 14px var(--font-sans); color: var(--brand); background: none; border: 1.5px solid var(--brand); border-radius: var(--radius-button); cursor: pointer; }
-.button:hover { outline: .5px solid var(--brand); }
 
 @media (max-width: 560px) {
   .item-head { flex-direction: column; align-items: flex-start; gap: 16px; }
   .tile--lg { width: 72px; height: 72px; padding: 10px; }
-  .guarantee { grid-template-columns: 1fr; gap: 0; }
 }

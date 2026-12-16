@@ -5,12 +5,9 @@ icon: laptop-island
 category: process
 order: 30
 symptom: It was on her laptop.
-aka: [Single copy, Personal storage]
-search: [backup, single point of failure, 3-2-1 backup rule, shared storage, disaster recovery, shadow IT, row limit truncation]
+search: [single copy, personal storage, backup, single point of failure, 3-2-1 backup rule, shared storage, disaster recovery, shadow IT, row limit truncation]
 patterns: [safety-net]
 ---
-
-The working data sits on one laptop, a USB stick, a personal drive or an e-mail attachment. If that one place goes, so does the data.
 
 ## Signs and symptoms
 

@@ -5,12 +5,9 @@ icon: impostor-value
 category: meaning
 order: 8
 symptom: Just put 9999 if you don't know.
-aka: [Sentinel value, Magic value, Dummy value]
-search: [sentinel value, magic number, null handling, missing data encoding, default value, dummy date]
+search: [sentinel value, magic value, dummy value, magic number, null handling, missing data encoding, default value, dummy date]
 patterns: [handshake-agreement, tripwire]
 ---
-
-`9999`, `-1`, `0`, `1900-01-01` or `"unknown"` in a numeric or date column. A real-looking value is used to say that there is no value.
 
 ## Signs and symptoms
 

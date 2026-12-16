@@ -5,12 +5,9 @@ icon: just-in-case-data
 category: process
 order: 31
 symptom: Keep the names in, we might need them.
-aka: [Data hoarding, Identifiers everywhere]
-search: [data minimisation, purpose limitation, retention policy, pseudonymisation, PII, least privilege, GDPR, data protection impact assessment]
+search: [data hoarding, identifiers everywhere, data minimisation, purpose limitation, retention policy, pseudonymisation, PII, least privilege, GDPR, data protection impact assessment]
 patterns: [travel-light]
 ---
-
-Names, phone numbers, addresses and locations are collected because they might be useful, travel with the data into every analysis file, and stay on the drive long after the project closed.
 
 ## Signs and symptoms
 

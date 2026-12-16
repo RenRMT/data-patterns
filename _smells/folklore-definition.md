@@ -5,12 +5,9 @@ icon: folklore-definition
 category: process
 order: 25
 symptom: Depends who you ask.
-aka: [Undocumented definition, Competing figures]
-search: [business glossary, semantic layer, metric definition, data dictionary, metadata management, conformed dimensions, definition drift]
+search: [undocumented definition, competing figures, business glossary, semantic layer, metric definition, data dictionary, metadata management, conformed dimensions, definition drift]
 patterns: [define-once, data-map]
 ---
-
-"Active client". "People reached". "Completed". The words are in every report, and their meaning is passed on by word of mouth. In 2022 the term meant something different, and nobody wrote down when it changed.
 
 ## Signs and symptoms
 

@@ -5,12 +5,9 @@ icon: free-text-free-for-all
 category: intake
 order: 32
 symptom: Forty-seven spellings of one department.
-aka: [Unvalidated entry, No data validation]
-search: [data validation, controlled vocabulary, dropdown list, input constraints, enumerated type, data entry design, reference data]
+search: [unvalidated entry, data validation, controlled vocabulary, dropdown list, input constraints, enumerated type, data entry design, reference data]
 patterns: [master-list, handshake-agreement]
 ---
-
-The form or sheet lets people type anything into a field that has a limited set of right answers: a department, a district, a status, a yes or no.
 
 ## Signs and symptoms
 

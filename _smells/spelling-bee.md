@@ -5,12 +5,9 @@ icon: spelling-bee
 category: meaning
 order: 13
 symptom: Finance, finance, FIN, Fin. and Finance dept are all the same.
-aka: [Inconsistent categories, Dirty labels]
-search: [data standardisation, controlled vocabulary, reference data, mapping table, fuzzy matching, categorical consistency, trim and clean]
+search: [inconsistent categories, dirty labels, data standardisation, controlled vocabulary, reference data, mapping table, fuzzy matching, categorical consistency, trim and clean]
 patterns: [master-list, data-here-logic-there]
 ---
-
-`Finance`, `finance`, `FIN`, `Fin.`, `Finance dept`. All mean the same thing, and the data treats them as five.
 
 ## Signs and symptoms
 

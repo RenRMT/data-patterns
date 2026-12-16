@@ -5,12 +5,9 @@ icon: fossil-values
 category: process
 order: 23
 symptom: The total was right when I typed it.
-aka: [Stored derived values, Stale aggregates, Stale pivot table]
-search: [derived data, materialised view, cache invalidation, denormalisation, computed column, refresh schedule, staleness]
+search: [stored derived values, stale aggregates, stale pivot table, derived data, materialised view, cache invalidation, denormalisation, computed column, refresh schedule, staleness]
 patterns: [data-here-logic-there, push-button-rerun]
 ---
-
-A total, an age, a flag or a category was calculated once and saved as a value. The inputs have changed since. The stored result has not.
 
 ## Signs and symptoms
 

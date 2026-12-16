@@ -5,12 +5,9 @@ icon: number-from-nowhere
 category: process
 order: 26
 symptom: I got it from a slide.
-aka: [No provenance, Untraceable figure]
-search: [data lineage, provenance, audit columns, load timestamp, metadata, traceability, data catalog]
+search: [untraceable figure, data lineage, provenance, audit columns, load timestamp, metadata, traceability, data catalog]
 patterns: [data-map, untouched-original]
 ---
-
-A number is in the report. Which file did it come from? When was it loaded? Which steps touched it on the way? Nobody can say.
 
 ## Signs and symptoms
 

@@ -5,12 +5,9 @@ icon: buried-logic
 category: process
 order: 28
 symptom: Column AF is hidden. It holds the correction factor.
-aka: [Hardcoded values, Magic numbers, Hidden columns]
-search: [magic numbers, hardcoded constants, parameter table, configuration, spreadsheet formula smells, named ranges, code review]
+search: [hardcoded values, magic numbers, hidden columns, parameter table, configuration, spreadsheet formula smells, named ranges, code review]
 patterns: [data-here-logic-there]
 ---
-
-`=B2*1.21` in four hundred cells. A formula in the middle of the source data. A hidden column with an adjustment. A filter three steps into a query that drops certain rows. The logic works, and nobody can see it.
 
 ## Signs and symptoms
 
@@ -22,7 +19,7 @@ patterns: [data-here-logic-there]
 
 ## Why it hurts
 
-A rule that cannot be seen cannot be reviewed or updated. When the VAT rate changes, some of the four hundred cells get missed. Ranges that do not grow leave data out without an error: an influential 2010 economics paper on debt and growth had to be corrected after reviewers found that an averaging formula skipped five countries.
+A rule that cannot be seen cannot be reviewed or updated. When the VAT rate changes, some of the cells that use it get missed. Ranges that do not grow leave data out without an error: an influential 2010 economics paper on debt and growth had to be corrected after reviewers found that an averaging formula skipped five countries.
 
 ## Treatment
 

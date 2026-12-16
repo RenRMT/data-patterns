@@ -5,12 +5,9 @@ icon: double-duty-column
 category: meaning
 order: 12
 symptom: If it starts with an X, it's actually a refund.
-aka: [Overloaded column, Mixed-purpose field]
-search: [overloaded field, one column one concept, atomic values, column semantics, data profiling, parsing]
+search: [overloaded column, mixed-purpose field, one column one concept, atomic values, column semantics, data profiling, parsing]
 patterns: [plain-table, handshake-agreement]
 ---
-
-A status field that also holds the reason. An ID field that sometimes reads `tbd, see comment`. An amount column where negative means something different for some rows. One column carries two concepts, and which one applies depends on the row.
 
 ## Signs and symptoms
 

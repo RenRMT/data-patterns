@@ -5,12 +5,9 @@ icon: one-way-street
 group: move
 order: 7
 tier: 2
-guarantee: Each step has one job, so a wrong number can be traced to the step that made it.
 symptom: Don't touch that tab.
-question: Are received, clean and reporting data kept apart, with links running one way?
-first_step: Split your most important report into a clean data file and a separate report file that reads from it.
-aka: [Layered architecture, Received / clean / reporting]
-search: [medallion architecture, bronze silver gold, staging layer, data mart, layered architecture, directed acyclic graph, separation of concerns]
+question: Are received, clean and reporting data kept apart?
+search: [layered architecture, received / clean / reporting, medallion architecture, bronze silver gold, staging layer, data mart, directed acyclic graph, separation of concerns]
 ---
 
 ## The problem

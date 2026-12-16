@@ -5,12 +5,9 @@ icon: travel-light
 group: care
 order: 16
 tier: 3
-guarantee: Sensitive data stays contained, and data you do not hold cannot leak.
 symptom: Who has a copy of the beneficiary list?
 question: Are personal identifiers kept apart from analysis data, with a date for deletion?
-first_step: Check one analysis file for columns that identify people, and move them to a restricted key file.
-aka: [Need to know, Data protection by design]
-search: [data minimisation, least privilege, pseudonymisation, retention policy, row-level security, column masking, GDPR, statistical disclosure control]
+search: [need to know, data protection by design, data minimisation, least privilege, pseudonymisation, retention policy, row-level security, column masking, GDPR, statistical disclosure control]
 ---
 
 ## The problem
@@ -27,7 +24,7 @@ Personal and sensitive data is collected "just in case", copied into every file 
 
 Data you do not hold cannot leak. In the aid sector, the harm from exposure falls on people with little power to respond.
 
-This pattern overrides the stakes tiers: any file that identifies people needs it from the first day.
+This pattern applies whatever the stakes: any file that identifies people needs it from the first day.
 
 ## Code Examples
 

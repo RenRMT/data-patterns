@@ -5,11 +5,8 @@ icon: push-button-rerun
 group: move
 order: 8
 tier: 2
-guarantee: The same input gives the same output, whoever runs it.
 symptom: Only Sam knows how to do the report.
 question: Could a colleague reproduce last month's report from the received files without asking you anything?
-first_step: Write down the manual steps for one report, have a colleague follow them, then automate the steps that repeat most.
-aka: [Reproducible processing]
 search: [reproducibility, idempotency, deterministic pipeline, data pipeline, orchestration, bus factor, full refresh vs incremental]
 ---
 

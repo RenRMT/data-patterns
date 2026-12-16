@@ -5,12 +5,9 @@ icon: untouched-original
 group: move
 order: 6
 tier: 1
-guarantee: The original is always available, so any later mistake can be undone by starting again.
 symptom: Which version did they actually send?
 question: Are the files you received kept unedited?
-first_step: Create a received folder for one recurring dataset and agree that nobody opens those files to edit them.
-aka: [Raw layer, Landing zone]
-search: [immutable raw data, bronze layer, landing zone, append-only, raw vault, ELT, write once read many]
+search: [raw layer, landing zone, immutable raw data, bronze layer, append-only, raw vault, ELT, write once read many]
 ---
 
 ## The problem
