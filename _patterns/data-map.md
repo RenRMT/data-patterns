@@ -26,7 +26,7 @@ A data map lists, for each dataset:
 - which outputs use it
 - owner and deputy
 
-A data dictionary lists, for each column: name, meaning, type, unit, allowed values, and how missing is written. Definitions carry a date and an owner, because "active client" will not mean the same thing in three years.
+A data dictionary lists, for each column: name, meaning, type, unit, allowed values, and how missing is written. For the definitions of indicators, see [Define once]({{ site.baseurl }}/patterns/define-once/).
 
 Each table also carries its own provenance: where each row came from and when it was loaded.
 

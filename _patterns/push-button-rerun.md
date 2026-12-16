@@ -22,7 +22,7 @@ A repeatable process can be checked, handed over, fixed once and rerun. Where st
 
 The test: could a colleague reproduce last month's report from the received files alone, without asking you anything?
 
-Two kinds of manual step need different treatment. If the step is a rule ("region codes are upper case"), write the rule into the process. If it is a judgement ("this partner's 'North' means district 4"), record the judgement as a row in a mapping table, so it is reusable and reviewable.
+Manual fixes have to be written down before they can be repeated: [Data here, logic there]({{ site.baseurl }}/patterns/data-here-logic-there/) shows where rules, mappings and corrections go.
 
 ## Code Examples
 

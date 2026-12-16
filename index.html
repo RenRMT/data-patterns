@@ -1,18 +1,26 @@
 ---
 layout: default
 ---
-{%- assign smells = site.smells | sort: "order" -%}
-{%- assign patterns = site.patterns | sort: "order" -%}
-
-<section class="hero">
-  <p class="eyebrow"><span class="mark" aria-hidden="true"></span>A plain language guide to</p>
+<header class="page-head">
   <h1>Data smells and data patterns</h1>
   <p class="lead">
-    Good data practice is the same whether your data sits in Delta Lake or three Excel
-    files. The tools and mechanisms may change, but good habits stay the same. On this site I give names to the signs that indicate problems (smells) and the habits that
-    prevent them (patterns). 
+    Good data practice depends on structure and discipline more than on tools. A well-kept
+    Excel workbook is worth more than a disorganised Delta Lake.
   </p>
-</section>
+</header>
+
+<div class="prose" style="margin-top:24px">
+  <p>
+    This site is written for two groups of people. If data is not your profession, it offers a framework
+    for good data practice that you can apply with any tool. If it is, it gives you
+    non-technical language to explain why good practice matters.
+  </p>
+  <p>
+    The concepts themselves are not new: most come from software development, data engineering
+    and good spreadsheet practice. This site gives them memorable names, and links every smell
+    to the patterns that treat it.
+  </p>
+</div>
 
 <div class="doors">
   <a class="door door--smells" href="{{ '/smells/' | relative_url }}">

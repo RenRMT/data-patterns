@@ -22,7 +22,7 @@ Separate the work into three layers. Each reads from the one before and never wr
 
 | Layer | Holds | Rule |
 | --- | --- | --- |
-| Received | Data exactly as it arrived | Nobody edits here |
+| Received | The [untouched original]({{ site.baseurl }}/patterns/untouched-original/): data exactly as it arrived | Nobody edits here |
 | Clean | Standardised, checked, joined to master lists | Nobody types here; it is rebuilt from received |
 | Reporting | Agreed indicators, shaped for one use | Nobody stores data here |
 
