@@ -81,7 +81,7 @@ main { padding: var(--main-pad); max-width: var(--main-max); flex: 1; min-width:
 .card-text span { font-size: var(--fs-small); line-height: 1.45; color: var(--muted); }
 
 /* ---------- Home and catalogs ---------- */
-.doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: var(--gap-section); }
+.doors { display: grid; gap: 20px; margin-top: var(--gap-section); max-width: var(--measure); }
 .door { display: flex; flex-direction: column; gap: 6px; padding: 20px 22px 22px; text-decoration: none; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); transition: border-color var(--dur-fast); }
 .door:hover { border-color: var(--accent); color: var(--ink); }
 .door .tile { margin-bottom: 10px; }
