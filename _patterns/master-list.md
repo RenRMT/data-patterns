@@ -5,12 +5,9 @@ icon: master-list
 group: structure
 order: 3
 tier: 2
-guarantee: Records match reliably, and a name fixed once is fixed everywhere.
 symptom: Is KLA the same as Kampala?
-question: Do sites, partners and people have IDs that come from one official master list?
-first_step: Build the master list for the entity that causes the most matching pain, usually locations or partners, and turn its column into a dropdown in the entry templates.
-aka: [Reference data, Lookup table]
-search: [surrogate key, primary key, foreign key, dimension table, master data management, reference data, referential integrity, crosswalk table]
+question: Do sites, partners and people have IDs from one master list?
+search: [reference data, lookup table, surrogate key, primary key, foreign key, dimension table, master data management, referential integrity, crosswalk table]
 ---
 
 ## The problem

@@ -3,14 +3,11 @@ title: Fuzzy handshake
 plain: Two datasets matched on free text
 icon: fuzzy-handshake
 category: identity
-order: 18
+order: 17
 symptom: We match them on organisation name.
-aka: [Joining on names, Text-based lookup]
-search: [fuzzy matching, record linkage, entity resolution, crosswalk table, join key, approximate lookup, deduplication]
+search: [joining on names, text-based lookup, fuzzy matching, record linkage, entity resolution, crosswalk table, join key, approximate lookup, deduplication]
 patterns: [master-list, data-here-logic-there]
 ---
-
-Two systems or files are linked by organisation name, department name or person name, because they share no code. Some rows match, some do not, and some match the wrong partner.
 
 ## Signs and symptoms
 

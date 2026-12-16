@@ -5,12 +5,9 @@ icon: data-here-logic-there
 group: move
 order: 9
 tier: 3
-guarantee: Logic is visible and reviewable, and every correction keeps its original value and its reason.
 symptom: Yellow means corrected.
-question: Are data tables free of formulas, colour codes and untracked manual fixes?
-first_step: Find one place where the team edits data directly to fix it, and replace that with a corrections tab.
-aka: [Corrections log, Mapping table]
-search: [separation of data and code, configuration as data, mapping table, lookup table, audit trail, parameter table, magic numbers]
+question: Are data tables free of formulas and manual fixes?
+search: [corrections log, mapping table, separation of data and code, configuration as data, lookup table, audit trail, parameter table, magic numbers]
 ---
 
 ## The problem

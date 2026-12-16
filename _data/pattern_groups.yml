@@ -1,23 +1,19 @@
 - id: structure
-  letter: A
   title: Structure the data
   description: >-
     The shape of your dataset. Get these wrong and every later step inherits
     its problems.
 - id: move
-  letter: B
   title: Move the data
   description: >-
     The path your data follows. From the moment it is recorded to the moment it appears in
     a report.
 - id: trust
-  letter: C
   title: Trust the data
   description: >-
     The contracts and agreements. They catch problems at the handover, before release and
     after release.
 - id: care
-  letter: D
   title: Look after the data
   description: >-
     Data responsibility. Who knows, who owns, what stays and what should not be

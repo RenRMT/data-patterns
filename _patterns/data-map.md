@@ -5,12 +5,9 @@ icon: data-map
 group: care
 order: 14
 tier: 2
-guarantee: Knowledge survives staff changes, and you can see what a change will affect.
 symptom: Where does this number come from?
-question: Is there a current data map, with a named owner and deputy for the dataset?
-first_step: Draw the data flow for one programme on a single page with the team, and mark every step that depends on one person.
-aka: [Data flow diagram, Data dictionary, Read-me tab]
-search: [data lineage, data catalog, data dictionary, metadata, data ownership, data steward, provenance, impact analysis]
+question: Is there a current data map with a named owner?
+search: [data flow diagram, data dictionary, read-me tab, data lineage, data catalog, metadata, data ownership, data steward, provenance, impact analysis]
 ---
 
 ## The problem
@@ -24,7 +21,7 @@ Keep a simple, current map of every source, processing step and output, and give
 A data map lists, for each dataset:
 
 - source, and how it arrives (form, email, export)
-- frequency and grain
+- frequency and [grain]({{ site.baseurl }}/patterns/grain-statement/)
 - where it is stored at each layer
 - which outputs use it
 - owner and deputy

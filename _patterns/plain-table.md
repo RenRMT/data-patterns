@@ -5,11 +5,8 @@ icon: plain-table
 group: structure
 order: 1
 tier: 1
-guarantee: Any tool can read the data without a person reshaping it first.
 symptom: I need an hour to reformat it first.
 question: Is the dataset a single table with one header row, one record per row and one value per cell?
-first_step: Rebuild one "pretty" sheet as an Excel Table, and recreate the old layout from it as a pivot table.
-aka: [Tidy data, Long format]
 search: [tidy data, long format vs wide format, unpivot, melt, first normal form, rectangular data]
 ---
 

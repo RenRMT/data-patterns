@@ -5,12 +5,9 @@ icon: many-faced-blank
 category: meaning
 order: 9
 symptom: Blank means no. I think.
-aka: [Overloaded null, Ambiguous missing value]
-search: [null semantics, missing data, missingness, not applicable vs unknown, MCAR MAR MNAR, null handling]
+search: [overloaded null, ambiguous missing value, null semantics, missing data, missingness, not applicable vs unknown, MCAR MAR MNAR, null handling]
 patterns: [handshake-agreement, data-map]
 ---
-
-A cell is empty. It could mean not applicable, not yet collected, refused, unknown, or zero. All five look identical.
 
 ## Signs and symptoms
 

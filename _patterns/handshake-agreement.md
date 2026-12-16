@@ -5,12 +5,9 @@ icon: handshake-agreement
 group: trust
 order: 10
 tier: 3
-guarantee: Problems are caught at the handover, where the sender can still fix them.
 symptom: The partner changed the template again.
-question: Do incoming files follow a fixed template that is checked on arrival?
-first_step: Turn the most common partner submission into a locked template with validation and a one-page data dictionary.
-aka: [Submission template, Data dictionary]
-search: [data contract, schema, schema enforcement, schema validation, schema drift, schema evolution, interface agreement, data dictionary]
+question: Do incoming files follow a fixed, checked template?
+search: [submission template, data dictionary, data contract, schema, schema enforcement, schema validation, schema drift, schema evolution, interface agreement]
 ---
 
 ## The problem
@@ -27,7 +24,7 @@ A contract specifies:
 - type and format per column
 - allowed values (lists, ranges)
 - how missing values are written, and the difference between zero and unknown
-- the grain and the IDs used
+- the [grain]({{ site.baseurl }}/patterns/grain-statement/) and the IDs used
 - the deadline, and who to contact when a file fails
 - how changes are announced: no new column and no new meaning for a code without notice
 

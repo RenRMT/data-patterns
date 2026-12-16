@@ -5,12 +5,9 @@ icon: grain-statement
 group: structure
 order: 2
 tier: 2
-guarantee: Totals and joins are safe, because everyone knows what is being counted.
 symptom: Why does this add up to 140%?
 question: Can everyone on the team say what one row represents?
-first_step: Write the one-sentence grain statement for each dataset. Where the team cannot agree on it, you have found a problem.
-aka: [Level of detail, Unit of observation]
-search: [grain, granularity, fact table grain, unit of analysis, fan-out join, cardinality]
+search: [level of detail, unit of observation, grain, granularity, fact table grain, unit of analysis, fan-out join, cardinality]
 ---
 
 ## The problem

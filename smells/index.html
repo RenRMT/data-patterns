@@ -3,27 +3,15 @@ layout: default
 title: Data smells
 ---
 <header class="page-head">
-  <p class="eyebrow"><span class="mark" aria-hidden="true"></span>Catalogue</p>
-  <h1 style="margin-top:8px">Data smells</h1>
+  <h1>Data smells</h1>
   <p class="lead">
     A data smell is the counterpart of a code smell: a surface-level sign that something
     may be wrong with your data. 
   </p>
+  <p class="section-desc" style="margin-top:12px">
+    New to the idea? Read <a href="{{ '/guides/smells-and-patterns/' | relative_url }}">What are data smells and patterns?</a>
+  </p>
 </header>
-
-<div class="prose" style="margin-top:18px">
-  <p>
-    Data smells do not immediately break a database, pipeline or spreadsheet, but they indicate an increased 
-    risk of tech debt or silent failures in the future. Fixing an issue at data entry is usually less costly than fixing it 
-    in storage, which is less costly than fixing in in a report. The later you fix it, the higher the cost and the number 
-    of people who need to know about the fix.
-  </p>
-  <p>
-    While a code smell points at a design problem, a data smell often points at an organisational one. 
-    If department names are entered as free text it means that nobody is responsible for the department list. 
-    In those cases the right approach is to start a conversation about data ownership, not writing a script.
-  </p>
-</div>
 
 <input class="filter" type="search" data-filter placeholder="Filter by name, symptom or search term" aria-label="Filter smells">
 
@@ -32,7 +20,6 @@ title: Data smells
 <section class="section" id="{{ cat.id }}" data-filter-group>
   <div class="section-head">
     <h2>{{ cat.title }}</h2>
-    <span class="meta">{{ cat.plain }} · {{ items.size }}</span>
   </div>
   <p class="section-desc">{{ cat.description }}</p>
   <div class="grid">
@@ -43,6 +30,6 @@ title: Data smells
 
 <section class="section">
   <div class="prose" style="margin-top:8px">
-    <p>Short on time? The <a href="{{ '/guides/ten-minute-scan/' | relative_url }}">ten-minute scan</a> finds most smells in a new dataset.</p>
+    <p>Short on time? The <a href="{{ '/guides/ten-minute-scan/' | relative_url }}">ten-minute scan</a> finds the most visible smells in a new dataset.</p>
   </div>
 </section>

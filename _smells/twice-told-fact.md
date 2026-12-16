@@ -2,15 +2,12 @@
 title: Twice-told fact
 plain: The same fact collected or typed in two places
 icon: twice-told-fact
-category: intake
-order: 35
+category: identity
+order: 20
 symptom: The two trackers don't agree.
-aka: [Double entry, Re-keying, Duplicate collection]
-search: [system of record, single source of truth, double data entry, data duplication, redundancy, reconciliation, data silos]
+search: [re-keying, duplicate collection, system of record, single source of truth, double data entry, data duplication, redundancy, reconciliation, data silos]
 patterns: [single-home]
 ---
-
-The same fact is recorded in the paper register, the field tracker, the partner report and the donor template. Or two forms from two teams ask the same people the same question.
 
 ## Signs and symptoms
 

@@ -5,12 +5,9 @@ icon: define-once
 group: structure
 order: 4
 tier: 3
-guarantee: There is one official figure per indicator, and reports can only differ by their visible filters.
 symptom: Which number is right?
 question: Does each indicator have one written definition and one place where it is calculated?
-first_step: Take the indicator that causes the most disagreement, write its reference sheet with the people who use it, and move its calculation to one place.
-aka: [Single source of truth for metrics]
-search: [semantic layer, metrics layer, measures, business glossary, KPI definition, conformed metrics, gold layer]
+search: [single source of truth for metrics, semantic layer, metrics layer, measures, business glossary, KPI definition, conformed metrics, gold layer]
 ---
 
 ## The problem
@@ -28,7 +25,7 @@ An indicator reference sheet records:
 - name, code and plain-language definition
 - the exact calculation: numerator, denominator, what counts and what does not
 - unit and disaggregations
-- source dataset and its grain
+- source dataset and its [grain]({{ site.baseurl }}/patterns/grain-statement/)
 - how double-counting is handled (unique people versus contacts)
 - owner and date of last change
 

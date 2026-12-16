@@ -5,12 +5,9 @@ icon: calendar-columns
 category: shape
 order: 2
 symptom: Next year we just add twelve more columns.
-aka: [Wide format, Crosstab storage]
 search: [wide format, long format, unpivot, melt, pivot, tidy data, crosstab]
 patterns: [plain-table]
 ---
-
-Months, years, regions or categories sit across the top as column names: `jan`, `feb`, `mar`. The column headers contain data.
 
 ## Signs and symptoms
 

@@ -2,15 +2,12 @@
 title: Muffled alarm
 plain: Errors hidden instead of handled
 icon: muffled-alarm
-category: process
+category: hazard
 order: 29
 symptom: I wrapped it in IFERROR so it stops complaining.
-aka: [Swallowed errors, Silent failure]
-search: [error handling, silent failure, fail fast, error swallowing, null propagation, inner join data loss, data quality monitoring]
+search: [swallowed errors, silent failure, error handling, fail fast, null propagation, inner join data loss, data quality monitoring]
 patterns: [tripwire]
 ---
-
-`=IFERROR(VLOOKUP(...), 0)` everywhere. Errors replaced with blank in a query step. A `try` that carries on whatever happens. The warning has been switched off and the problem is still there.
 
 ## Signs and symptoms
 

@@ -5,12 +5,9 @@ icon: everything-is-text
 category: meaning
 order: 10
 symptom: The SUM gives zero.
-aka: [Stringly typed data, Numbers stored as text]
-search: [data types, type casting, stringly typed, locale, decimal separator, date parsing, ISO 8601, schema on read]
+search: [numbers stored as text, data types, type casting, stringly typed, locale, decimal separator, date parsing, ISO 8601, schema on read]
 patterns: [handshake-agreement, tripwire]
 ---
-
-Dates are stored as text. Numbers carry thousands separators, currency signs or spaces. Yes/no is a mix of `Yes`, `Y`, `TRUE`, `1` and `x`. The values look right and behave wrong.
 
 ## Signs and symptoms
 

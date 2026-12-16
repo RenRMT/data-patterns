@@ -9,12 +9,8 @@ layout: default
   <h1>Data smells and data patterns</h1>
   <p class="lead">
     Good data practice is the same whether your data sits in Delta Lake or three Excel
-    files. The tools and mechanisms may change, but good habits stay the same.  
-  </p>
-  <p>
-    On this site I give names to the things that go wrong (smells) and the habits that
-    prevent them (patterns), with examples in Excel, Power Query and Databricks, and
-    the relevant data engineering terms to search for if you want to read further.
+    files. The tools and mechanisms may change, but good habits stay the same. On this site I give names to the signs that indicate problems (smells) and the habits that
+    prevent them (patterns). 
   </p>
 </section>
 
@@ -23,41 +19,19 @@ layout: default
     <span class="tile">{% include icon.html name="spelling-bee" %}</span>
     <strong>Data smells</strong>
     <span>A smell is a sign that something more structural may be wrong in the data. It is an early indicator of technical debt.</span>
-    <span class="count">{{ smells.size }} smells in {{ site.data.smell_categories.size }} families</span>
   </a>
   <a class="door" href="{{ '/patterns/' | relative_url }}">
     <span class="tile">{% include icon.html name="one-way-street" %}</span>
     <strong>Data patterns</strong>
     <span>A pattern provides a reusable solution for common problems, that works in any tool you use.</span>
-    <span class="count">{{ patterns.size }} patterns in {{ site.data.pattern_groups.size }} groups</span>
   </a>
 </div>
 
 <section class="section">
-  <div class="section-head"><h2>Why this is important</h2></div>
-  <p class="section-desc">
-    Spreadsheet errors are frequent, silent and unrelated to skill. Most errors are made by very careful people,
-    so the remedy is not to ask people to pay more attention. Instead, add structure and checks.
-  </p>
-  <ul class="bans">
-    <li><b>91%</b>of 54 real-world spreadsheets audited since 1997 contained errors.<cite>Panko, 2008</cite></li>
-    <li><b>15,841</b>COVID-19 cases missing from UK daily reporting, cut off by a row limit.<cite>Public Health England, 2020</cite></li>
-    <li><b>1 in 5</b>genomics papers with Excel gene lists had names converted to dates.<cite>Ziemann et al., 2016</cite></li>
-  </ul>
-</section>
-
-<section class="section">
-  <div class="section-head"><h2>How I built the pages</h2></div>
   <div class="prose" style="margin-top:8px">
-    <ul>
-      <li><strong>A name you can say in a meeting.</strong> "That's a suitcase cell" is easier than "that violates first normal form".</li>
-      <li><strong>Plain language first.</strong> What you see, why it hurts, and what to do about it.</li>
-      <li><strong>Common examples.</strong> Excel, Power Query / Power BI, and Databricks (Python and SQL).</li>
-      <li><strong>Search terms.</strong> The data engineering vocabulary, so you can find the wider literature.</li>
-    </ul>
     <p>
-      Not sure where to start? Read <a href="{{ '/guides/how-much-is-enough/' | relative_url }}">How much is enough</a>,
-      then take the <a href="{{ '/guides/self-assessment/' | relative_url }}">self-assessment</a> for one dataset.
+      Not sure where to start? Read more about <a href="{{ '/guides/smells-and-patterns/' | relative_url }}">data smells and patterns</a>,
+      then find out <a href="{{ '/guides/self-assessment/' | relative_url }}">how much is enough</a> for one dataset.
     </p>
   </div>
 </section>

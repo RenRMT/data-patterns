@@ -3,14 +3,11 @@ title: Overeager autocorrect
 plain: The tool changed your values when it opened the file
 icon: overeager-autocorrect
 category: meaning
-order: 15
+order: 14
 symptom: The postcodes lost their zeros.
-aka: [Automatic data conversion, Leading zeros lost, Scientific notation]
-search: [automatic data conversion, type inference, leading zeros, scientific notation, 15 significant digits, gene name errors, schema inference]
+search: [automatic data conversion, leading zeros lost, scientific notation, type inference, 15 significant digits, gene name errors, schema inference]
 patterns: [untouched-original, handshake-agreement]
 ---
-
-Postcode `01234` became `1234`. An order number became `1.23457E+15`. `1-3` became 1 March and `SEPT2` became a date. Nobody typed these changes; the tool made them while opening the file.
 
 ## Signs and symptoms
 

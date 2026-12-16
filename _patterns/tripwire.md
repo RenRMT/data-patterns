@@ -5,12 +5,9 @@ icon: tripwire
 group: trust
 order: 11
 tier: 2
-guarantee: Errors are found by a written check or a second reader, before the audience finds them.
 symptom: The donor spotted it.
-question: Are written checks run, and a second person's review done, before numbers go out?
-first_step: List the three errors that embarrassed the team most in the past year and turn each into a check.
-aka: [Data quality checks, Four-eyes review]
-search: [data quality tests, expectations, assertions, data validation, reconciliation, anomaly detection, data observability, peer review]
+question: Are numbers checked and reviewed before they go out?
+search: [data quality checks, four-eyes review, expectations, assertions, data validation, reconciliation, anomaly detection, data observability, peer review]
 ---
 
 ## The problem
@@ -26,7 +23,7 @@ Written checks catch the same errors every time. A second reviewer catches what 
 | Check | Example rule |
 | --- | --- |
 | Completeness | Every expected site has submitted for the month |
-| Uniqueness | No duplicate IDs at the grain |
+| Uniqueness | No duplicate IDs at the [grain]({{ site.baseurl }}/patterns/grain-statement/) |
 | Validity | Values fall within allowed ranges and lists |
 | Consistency | Disaggregations sum to the total (female + male = total) |
 | Referential integrity | Every site ID exists in the master list |

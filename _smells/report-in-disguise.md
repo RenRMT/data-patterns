@@ -5,12 +5,9 @@ icon: report-in-disguise
 category: shape
 order: 1
 symptom: The data starts on row 7.
-aka: [Presentation layout, Merged cells, Multi-row headers]
-search: [tidy data, merged cells, multi-level header, fill down, promote headers, semi-structured spreadsheet]
+search: [presentation layout, merged cells, tidy data, multi-level header, fill down, promote headers, semi-structured spreadsheet]
 patterns: [plain-table, one-way-street]
 ---
-
-The sheet is formatted to be read by a person: a title and logo on top, headers spread over two or three rows, merged cells, blank rows for spacing, a category typed once with the rows below left empty. It is a report, and it is being used as the place where the data lives.
 
 ## Signs and symptoms
 

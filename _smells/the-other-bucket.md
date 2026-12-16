@@ -2,15 +2,12 @@
 title: The "other" bucket
 plain: A list so tight that everything lands in "Other"
 icon: the-other-bucket
-category: intake
-order: 33
+category: meaning
+order: 15
 symptom: Just pick Other.
-aka: [Over-constrained form, Catch-all category]
-search: [form design, catch-all category, category coverage, other specify, survey design, taxonomy maintenance]
+search: [over-constrained form, catch-all category, form design, category coverage, other specify, survey design, taxonomy maintenance]
 patterns: [handshake-agreement, tripwire]
 ---
-
-The opposite of free text everywhere. The form offers a short fixed list, reality does not fit it, and people choose "Other" or the nearest wrong answer.
 
 ## Signs and symptoms
 

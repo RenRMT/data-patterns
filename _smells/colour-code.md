@@ -5,12 +5,9 @@ icon: colour-code
 category: shape
 order: 5
 symptom: Yellow means checked. Or was it green?
-aka: [Meaning in formatting, Cell comments as data]
-search: [formatting as data, conditional formatting, status column, metadata in formatting, hierarchical column]
+search: [cell comments as data, formatting as data, conditional formatting, status column, metadata in formatting, hierarchical column]
 patterns: [plain-table, data-here-logic-there]
 ---
-
-Bold marks a total row. Yellow means checked, red means problem, strikethrough means cancelled. Indentation shows which rows belong under which heading. Important context sits in a cell comment. The information exists only as formatting.
 
 ## Signs and symptoms
 

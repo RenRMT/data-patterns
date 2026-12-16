@@ -5,12 +5,9 @@ icon: tab-per-month
 category: shape
 order: 7
 symptom: Copy last month's tab and clear it out.
-aka: [Sheet sprawl, Data in the tab name]
-search: [append queries, combine files, union, partitioning, data in file names, schema drift]
+search: [sheet sprawl, data in the tab name, append queries, combine files, union, partitioning, data in file names, schema drift]
 patterns: [plain-table, push-button-rerun]
 ---
-
-Thirty-six tabs with the same columns, one for each month. Or one file per partner, per year, per office. A variable that should be a column lives in the tab name or the file name.
 
 ## Signs and symptoms
 

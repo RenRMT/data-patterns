@@ -5,12 +5,9 @@ icon: suitcase-cell
 category: shape
 order: 3
 symptom: Just put them all in, separated by commas.
-aka: [Multi-valued cell, Delimited list in a field]
-search: [first normal form, atomic values, multi-valued attribute, split column, explode, one-to-many]
+search: [multi-valued cell, delimited list in a field, first normal form, atomic values, multi-valued attribute, split column, explode, one-to-many]
 patterns: [plain-table, grain-statement]
 ---
-
-One cell holds a list or a bundle: `Jansen; De Vries; Bakker` in a column called `involved`, or `Name (department, e-mail)` in one field.
 
 ## Signs and symptoms
 
