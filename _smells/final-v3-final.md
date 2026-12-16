@@ -2,7 +2,7 @@
 title: Final_v3_FINAL
 plain: Many copies of a file, and no certainty which is current
 icon: final-v3-final
-category: process
+category: identity
 order: 21
 symptom: Use the one I e-mailed on Tuesday, not the one on the drive.
 search: [file forking, versions in file names, the circulating workbook, version control, single source of truth, file versioning, version history, merge conflict, co-authoring]

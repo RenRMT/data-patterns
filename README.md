@@ -1,6 +1,6 @@
 # Data smells and patterns
 
-A plain-language, tool-agnostic catalogue of 36 data smells and 16 data patterns, with examples for Excel, Power Query / Power BI and Databricks. Built with Jekyll for GitHub Pages and styled with the REN Data design system.
+A plain-language, tool-agnostic catalogue of 31 data smells and 16 data patterns, with examples for Excel, Power Query / Power BI and Databricks. Built with Jekyll for GitHub Pages and styled with the REN Data design system.
 
 ## Structure
 

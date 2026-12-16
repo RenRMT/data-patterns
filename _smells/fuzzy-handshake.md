@@ -3,7 +3,7 @@ title: Fuzzy handshake
 plain: Two datasets matched on free text
 icon: fuzzy-handshake
 category: identity
-order: 18
+order: 17
 symptom: We match them on organisation name.
 search: [joining on names, text-based lookup, fuzzy matching, record linkage, entity resolution, crosswalk table, join key, approximate lookup, deduplication]
 patterns: [master-list, data-here-logic-there]

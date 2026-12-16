@@ -11,15 +11,15 @@
 - id: identity
   title: Identity Crises
   description: >-
-    It is unclear when two rows describe the same thing, or how a row in one
-    table finds its partner in another.
+    It is unclear which rows, records or files are the same thing,
+    and which one to trust.
 - id: process
   title: Broken Trails
   description: >-
-    The data may be fine now, but nobody can retrace how it got here,
-    repeat it next month, or get it back when it is gone.
-- id: intake
-  title: Intake Traps
+    Nobody can explain how the data got here, or repeat the steps
+    next month.
+- id: hazard
+  title: Hidden Hazards
   description: >-
-    The problem is created at the moment of collection. Fixing it here is
-    cheaper than fixing it anywhere downstream.
+    Everything looks fine today. The trouble builds up unnoticed and
+    shows itself when it is hard to repair.

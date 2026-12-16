@@ -2,8 +2,8 @@
 title: Twice-told fact
 plain: The same fact collected or typed in two places
 icon: twice-told-fact
-category: intake
-order: 35
+category: identity
+order: 20
 symptom: The two trackers don't agree.
 search: [re-keying, duplicate collection, system of record, single source of truth, double data entry, data duplication, redundancy, reconciliation, data silos]
 patterns: [single-home]

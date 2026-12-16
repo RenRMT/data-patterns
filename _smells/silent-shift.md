@@ -2,8 +2,8 @@
 title: Silent shift
 plain: The structure or meaning changed without notice
 icon: silent-shift
-category: process
-order: 27
+category: hazard
+order: 28
 symptom: The partner changed the template again.
 search: [schema drift, unannounced change, schema evolution, breaking change, data contract, schema validation, backward compatibility, column positions]
 patterns: [handshake-agreement, tripwire]

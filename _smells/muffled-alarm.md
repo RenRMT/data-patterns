@@ -2,7 +2,7 @@
 title: Muffled alarm
 plain: Errors hidden instead of handled
 icon: muffled-alarm
-category: process
+category: hazard
 order: 29
 symptom: I wrapped it in IFERROR so it stops complaining.
 search: [swallowed errors, silent failure, error handling, fail fast, null propagation, inner join data loss, data quality monitoring]

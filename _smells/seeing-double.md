@@ -3,7 +3,7 @@ title: Seeing double
 plain: Duplicates that nobody can define
 icon: seeing-double
 category: identity
-order: 19
+order: 18
 symptom: Is that the same household, or just a similar one?
 search: [undefined duplicates, double submissions, deduplication, business key, uniqueness constraint, duplicate detection, idempotency, record linkage, survivorship]
 patterns: [grain-statement, tripwire]

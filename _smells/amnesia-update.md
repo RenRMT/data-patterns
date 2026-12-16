@@ -3,7 +3,7 @@ title: Amnesia update
 plain: Overwriting a value and losing its history
 icon: amnesia-update
 category: process
-order: 24
+order: 26
 symptom: What was the status before it was closed?
 search: [destructive update, overwrite in place, slowly changing dimension, SCD type 2, event sourcing, change data capture, audit log, temporal table, append-only]
 patterns: [freeze-frame, untouched-original]

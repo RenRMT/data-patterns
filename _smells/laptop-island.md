@@ -2,7 +2,7 @@
 title: Laptop island
 plain: The only copy lives in one place
 icon: laptop-island
-category: process
+category: hazard
 order: 30
 symptom: It was on her laptop.
 search: [single copy, personal storage, backup, single point of failure, 3-2-1 backup rule, shared storage, disaster recovery, shadow IT, row limit truncation]

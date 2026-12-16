@@ -3,7 +3,7 @@ title: Number from nowhere
 plain: A figure nobody can trace back to its source
 icon: number-from-nowhere
 category: process
-order: 26
+order: 24
 symptom: I got it from a slide.
 search: [untraceable figure, data lineage, provenance, audit columns, load timestamp, metadata, traceability, data catalog]
 patterns: [data-map, untouched-original]

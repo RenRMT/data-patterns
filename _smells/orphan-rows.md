@@ -3,7 +3,7 @@ title: Orphan rows
 plain: References to things that do not exist
 icon: orphan-rows
 category: identity
-order: 20
+order: 19
 symptom: Some rows just drop out of the report.
 search: [broken references, dangling codes, referential integrity, foreign key, orphan records, anti join, inner join data loss, unknown member]
 patterns: [master-list, tripwire]

@@ -5,26 +5,28 @@ icon: spelling-bee
 category: meaning
 order: 13
 symptom: Finance, finance, FIN, Fin. and Finance dept are all the same.
-search: [inconsistent categories, dirty labels, data standardisation, controlled vocabulary, reference data, mapping table, fuzzy matching, categorical consistency, trim and clean]
+search: [free-text free-for-all, inconsistent categories, data validation, dropdown list, controlled vocabulary, reference data, mapping table, fuzzy matching, trim and clean]
 patterns: [master-list, data-here-logic-there]
 ---
 
 ## Signs and symptoms
 
-- A pivot table or slicer shows near-duplicates.
+- A pivot table or slicer shows near-duplicates, and counts per category look too small.
 - A category column has far more distinct values than there are real categories.
-- Counts per category look too small.
 - A lookup fails on values that look identical: one has a trailing space, a non-breaking space or a different case.
+- The entry field is an open text box: no dropdown, no validation rule, no error message.
 
 ## Why it hurts
 
 Grouping produces seven lines where there should be one, and each line understates the truth. The usual repair is a manual tidy-up before each report, redone next month.
 
-It usually means that nobody owns the list.
+It usually means that nobody owns the list, so each person spells the answer their own way.
 
 ## Treatment
 
-Keep a reference table of allowed values, and a mapping table that translates historical variants to them. The mapping is data: visible, reviewable and reusable. Prevent new variants with a dropdown at entry.
+Start where the data is entered, because that is the cheapest place to fix it. Offer a dropdown fed from a managed list, with a clear error message.
+
+For what is already there, keep a mapping table that translates each variant to the allowed value. That makes the repair visible and reusable.
 
 ## Code Examples
 
@@ -38,7 +40,9 @@ Normalise the invisible differences first: `=TRIM(CLEAN(SUBSTITUTE(A2, CHAR(160)
 =XLOOKUP([@department_raw], Map[variant], Map[department], "NO MATCH")
 ```
 
-List the `NO MATCH` values, add them to `Map`, and put data validation on the entry column.
+List the `NO MATCH` values and add them to `Map`.
+
+To prevent new variants, use *Data > Data Validation > List* with the managed list as source: `=INDIRECT("Departments[department]")`. Set the *Error Alert* to Stop. Pasting over a cell bypasses validation, so keep the check as well.
 
 </div>
 
@@ -51,7 +55,7 @@ Joined = Table.NestedJoin(Clean, {"department_raw"}, Map, {"variant"}, "m", Join
 Mapped = Table.ExpandTableColumn(Joined, "m", {"department"})
 ```
 
-Add a check query for rows where `department` is null. Fuzzy merge can suggest candidates for the mapping table; do not let it decide matches unseen.
+Add a check query for rows where `department` is null. Fuzzy merge can suggest candidates for the mapping table; do not let it decide matches unseen. Show the number of unmapped values in the report, so the problem stays visible to the people who enter the data.
 
 </div>
 
@@ -66,8 +70,10 @@ LEFT JOIN ref.department_map m ON m.variant = r.department_key;
 SELECT department_key, count(*) FROM mapped WHERE department IS NULL GROUP BY ALL;
 ```
 
+For a short, fixed list, let the table refuse anything else: `CHECK (status IN ('open', 'in progress', 'closed'))`.
+
 </div>
 
 ## When it is fine
 
-In a free-text field that is only read. Not in anything you group by.
+For names, descriptions and explanations, where the answer really is open. Not in anything you group by.
