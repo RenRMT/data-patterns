@@ -1,6 +1,5 @@
 ---
 title: Rumoured definition
-redirect_from: /smells/folklore-definition/
 plain: A term everyone uses and nobody has written down
 icon: rumoured-definition
 category: process

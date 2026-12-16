@@ -1,6 +1,5 @@
 ---
 title: Alternative facts
-redirect_from: /smells/twice-told-fact/
 plain: The same fact collected or typed in two places
 icon: alternative-facts
 category: identity

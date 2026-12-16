@@ -1,6 +1,5 @@
 ---
 title: Tidy data
-redirect_from: /patterns/plain-table/
 plain: Shape data as one plain rectangle
 icon: tidy-data
 group: structure

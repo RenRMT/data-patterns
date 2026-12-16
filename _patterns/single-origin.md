@@ -1,6 +1,5 @@
 ---
 title: Single origin
-redirect_from: /patterns/single-home/
 plain: Enter each fact once, at the source
 icon: single-origin
 group: move

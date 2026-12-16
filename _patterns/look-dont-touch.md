@@ -1,6 +1,5 @@
 ---
 title: Look, don't touch
-redirect_from: /patterns/untouched-original/
 plain: Keep what you received, exactly as it arrived
 icon: look-dont-touch
 group: move

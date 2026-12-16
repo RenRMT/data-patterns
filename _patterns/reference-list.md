@@ -1,6 +1,5 @@
 ---
 title: Reference list
-redirect_from: /patterns/master-list/
 plain: Stable IDs and one official list
 icon: reference-list
 group: structure

@@ -1,6 +1,5 @@
 ---
 title: Dressed-up data
-redirect_from: /smells/report-in-disguise/
 plain: A report layout used as a data table
 icon: dressed-up-data
 category: shape

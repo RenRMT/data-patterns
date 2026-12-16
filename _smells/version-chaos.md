@@ -1,6 +1,5 @@
 ---
 title: Version chaos
-redirect_from: /smells/final-v3-final/
 plain: Many copies of a file, and no certainty which is current
 icon: version-chaos
 category: identity

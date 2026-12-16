@@ -1,6 +1,5 @@
 ---
 title: Endless tabs
-redirect_from: /smells/tab-per-month/
 plain: One sheet or file per period, department or partner
 icon: endless-tabs
 category: shape

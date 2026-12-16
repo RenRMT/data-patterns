@@ -1,6 +1,5 @@
 ---
 title: Separate settings
-redirect_from: /patterns/data-here-logic-there/
 plain: Keep rates, mappings and corrections in their own tables
 icon: separate-settings
 group: move
