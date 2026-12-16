@@ -5,7 +5,6 @@ icon: data-map
 group: care
 order: 14
 tier: 2
-symptom: Where does this number come from?
 question: Is there a current data map with a named owner?
 search: [data flow diagram, data dictionary, read-me tab, data lineage, data catalog, metadata, data ownership, data steward, provenance, impact analysis]
 ---

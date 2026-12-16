@@ -5,7 +5,6 @@ icon: push-button-rerun
 group: move
 order: 8
 tier: 2
-symptom: Only Sam knows how to do the report.
 question: Could a colleague reproduce last month's report from the received files without asking you anything?
 search: [reproducibility, idempotency, deterministic pipeline, data pipeline, orchestration, bus factor, full refresh vs incremental]
 ---
@@ -22,7 +21,7 @@ A repeatable process can be checked, handed over, fixed once and rerun. Where st
 
 The test: could a colleague reproduce last month's report from the received files alone, without asking you anything?
 
-Manual fixes have to be written down before they can be repeated: [Data here, logic there]({{ site.baseurl }}/patterns/data-here-logic-there/) shows where rules, mappings and corrections go.
+Manual fixes have to be written down before they can be repeated: [Separate settings]({{ site.baseurl }}/patterns/separate-settings/) shows where rules, mappings and corrections go.
 
 ## Code Examples
 

@@ -4,9 +4,8 @@ plain: Values used as column headers
 icon: calendar-columns
 category: shape
 order: 2
-symptom: Next year we just add twelve more columns.
 search: [wide format, long format, unpivot, melt, pivot, tidy data, crosstab]
-patterns: [plain-table]
+patterns: [tidy-data]
 ---
 
 ## Signs and symptoms

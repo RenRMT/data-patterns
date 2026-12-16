@@ -4,9 +4,8 @@ plain: Rules and constants hidden where nobody looks
 icon: buried-logic
 category: process
 order: 23
-symptom: Column AF is hidden. It holds the correction factor.
 search: [hardcoded values, magic numbers, hidden columns, parameter table, configuration, spreadsheet formula smells, named ranges, code review]
-patterns: [data-here-logic-there]
+patterns: [separate-settings]
 ---
 
 ## Signs and symptoms

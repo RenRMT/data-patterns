@@ -5,7 +5,6 @@ icon: handshake-agreement
 group: trust
 order: 10
 tier: 3
-symptom: The partner changed the template again.
 question: Do incoming files follow a fixed, checked template?
 search: [submission template, data dictionary, data contract, schema, schema enforcement, schema validation, schema drift, schema evolution, interface agreement]
 ---

@@ -1,13 +1,12 @@
 ---
-title: Plain table
+title: Tidy data
 plain: Shape data as one plain rectangle
-icon: plain-table
+icon: tidy-data
 group: structure
 order: 1
 tier: 1
-symptom: I need an hour to reformat it first.
 question: Is the dataset a single table with one header row, one record per row and one value per cell?
-search: [tidy data, long format vs wide format, unpivot, melt, first normal form, rectangular data]
+search: [plain table, long format vs wide format, unpivot, melt, first normal form, rectangular data]
 ---
 
 ## The problem
@@ -65,7 +64,7 @@ in
     Long
 ```
 
-Better still, ask the source to send a plain table. Every layout you parse is a layout that can change.
+Better still, ask the source to send a tidy table. Every layout you parse is a layout that can change.
 
 </div>
 
@@ -92,4 +91,4 @@ In SQL the same reshaping is `SELECT * FROM t UNPIVOT (value FOR month IN (jan, 
 
 ## When to bend it
 
-Wide layouts are right for a final table that a person reads. Keep them at the reporting end and derive them from the plain table, so the plain table stays the one you maintain.
+Wide layouts are right for a final table that a person reads. Keep them at the reporting end and derive them from the tidy table, so the tidy table stays the one you maintain.

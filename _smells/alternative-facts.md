@@ -1,12 +1,11 @@
 ---
-title: Twice-told fact
+title: Alternative facts
 plain: The same fact collected or typed in two places
-icon: twice-told-fact
+icon: alternative-facts
 category: identity
 order: 20
-symptom: The two trackers don't agree.
-search: [re-keying, duplicate collection, system of record, single source of truth, double data entry, data duplication, redundancy, reconciliation, data silos]
-patterns: [single-home]
+search: [twice-told fact, re-keying, duplicate collection, system of record, single source of truth, double data entry, data duplication, redundancy, reconciliation, data silos]
+patterns: [single-origin]
 ---
 
 ## Signs and symptoms
@@ -23,7 +22,7 @@ Each retyping is a fresh chance of error, and a second copy is a second version 
 
 ## Treatment
 
-Name one home for each fact, as close as possible to where it happens. The other places stop collecting it and read from the home, by link or query. Where two systems must both hold it, one is the source and the other is fed from it automatically.
+Name one origin for each fact, as close as possible to where it happens. The other places stop collecting it and read from the origin, by link or query. Where two systems must both hold it, one is the source and the other is fed from it automatically.
 
 ## Code Examples
 
@@ -31,7 +30,7 @@ Name one home for each fact, as close as possible to where it happens. The other
 
 <div class="stack" data-stack="excel" markdown="1">
 
-Replace the retyped copy with a query on the home workbook (*Data > Get Data > From File > From Excel Workbook*). Until then, measure the disagreement:
+Replace the retyped copy with a query on the original workbook (*Data > Get Data > From File > From Excel Workbook*). Until then, measure the disagreement:
 
 ```
 =SUMPRODUCT(--(XLOOKUP(TrackerA[id], TrackerB[id], TrackerB[people], -1) <> TrackerA[people]))
@@ -41,7 +40,7 @@ Replace the retyped copy with a query on the home workbook (*Data > Get Data > F
 
 <div class="stack" data-stack="powerbi" markdown="1">
 
-Connect the report to the home and remove any manually maintained copy, including *Enter data* tables. While two sources still exist, a full outer merge on the ID shows where they differ:
+Connect the report to the origin and remove any manually maintained copy, including *Enter data* tables. While two sources still exist, a full outer merge on the ID shows where they differ:
 
 ```
 Both = Table.NestedJoin(TrackerA, {"id"}, TrackerB, {"id"}, "b", JoinKind.FullOuter)

@@ -4,7 +4,6 @@ plain: Dates, numbers and yes/no stored as text
 icon: everything-is-text
 category: meaning
 order: 10
-symptom: The SUM gives zero.
 search: [numbers stored as text, data types, type casting, stringly typed, locale, decimal separator, date parsing, ISO 8601, schema on read]
 patterns: [handshake-agreement, tripwire]
 ---

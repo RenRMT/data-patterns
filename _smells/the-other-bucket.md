@@ -4,7 +4,6 @@ plain: A list so tight that everything lands in "Other"
 icon: the-other-bucket
 category: meaning
 order: 15
-symptom: Just pick Other.
 search: [over-constrained form, catch-all category, form design, category coverage, other specify, survey design, taxonomy maintenance]
 patterns: [handshake-agreement, tripwire]
 ---

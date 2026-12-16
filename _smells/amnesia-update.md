@@ -4,16 +4,15 @@ plain: Overwriting a value and losing its history
 icon: amnesia-update
 category: process
 order: 26
-symptom: What was the status before it was closed?
 search: [destructive update, overwrite in place, slowly changing dimension, SCD type 2, event sourcing, change data capture, audit log, temporal table, append-only]
-patterns: [freeze-frame, untouched-original]
+patterns: [freeze-frame, look-dont-touch]
 ---
 
 ## Signs and symptoms
 
 - Questions about duration cannot be answered: how long was it open?
 - Last year's report cannot be reproduced, because the categories have moved.
-- Figures for past periods change when someone updates a master list.
+- Figures for past periods change when someone updates a reference list.
 - "Who changed this, and when?" has no answer.
 
 ## Why it hurts

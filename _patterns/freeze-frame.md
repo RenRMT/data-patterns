@@ -5,7 +5,6 @@ icon: freeze-frame
 group: trust
 order: 12
 tier: 3
-symptom: Why is Q2 different now?
 question: Is a dated, read-only copy saved of everything you report?
 search: [snapshot, point-in-time, time travel, slowly changing dimension, SCD type 2, event log, restatement, reporting cut-off, audit trail]
 ---

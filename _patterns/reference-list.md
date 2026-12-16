@@ -1,12 +1,11 @@
 ---
-title: Master list
+title: Reference list
 plain: Stable IDs and one official list
-icon: master-list
+icon: reference-list
 group: structure
 order: 3
 tier: 2
-symptom: Is KLA the same as Kampala?
-question: Do sites, partners and people have IDs from one master list?
+question: Do sites, partners and people have IDs from one reference list?
 search: [reference data, lookup table, surrogate key, primary key, foreign key, dimension table, master data management, referential integrity, crosswalk table]
 ---
 
@@ -16,10 +15,10 @@ Records are matched on names and free text, which are spelled differently in eve
 
 ## The pattern
 
-Everything you count or report on (people, households, sites, partners, indicators, projects) gets a unique ID, assigned once, at the source. Its descriptive details live in one master list, and all other data refers to it by ID.
+Everything you count or report on (people, households, sites, partners, indicators, projects) gets a unique ID, assigned once, at the source. Its descriptive details live in one reference list, and all other data refers to it by ID.
 
 - The ID is meaningless: a number or code that says nothing about the thing. Never a name, phone number or national ID number.
-- The master list has one row per thing, with the ID, the official name, attributes and an `active` flag. Retired entries are flagged, not deleted.
+- The reference list has one row per thing, with the ID, the official name, attributes and an `active` flag. Retired entries are flagged, not deleted.
 - Historical spellings go in a mapping table (`variant` to `id`), so the judgement "KLA means Kampala" is made once and stays visible.
 - Use existing standards where they exist: official administrative boundary codes (P-codes), IATI organisation identifiers, ISO country codes.
 
@@ -31,7 +30,7 @@ IDs survive respelling, translation and reorganisation.
 
 <div class="stack" data-stack="excel" markdown="1">
 
-Keep a `master_lists` workbook with one tab per entity. Entry columns in other workbooks are dropdowns (*Data > Data Validation > List*) that point to the master list, and lookups go by ID:
+Keep a `reference_lists` workbook with one tab per entity. Entry columns in other workbooks are dropdowns (*Data > Data Validation > List*) that point to the reference list, and lookups go by ID:
 
 ```
 =XLOOKUP([@site_id], Sites[site_id], Sites[site_name], "NO MATCH")
@@ -43,7 +42,7 @@ Count the `NO MATCH` results in a check cell. A lookup that returns 0 or blank o
 
 <div class="stack" data-stack="powerbi" markdown="1">
 
-Master lists are dimension tables. Add a query that lists the fact rows with no partner in the master list, instead of letting them drop out or land in a blank category:
+Reference lists are dimension tables. Add a query that lists the fact rows with no partner in the reference list, instead of letting them drop out or land in a blank category:
 
 ```
 let
@@ -66,7 +65,7 @@ ALTER TABLE silver.dim_site ADD CONSTRAINT pk_site PRIMARY KEY (site_id);
 ALTER TABLE silver.fact_report ADD CONSTRAINT fk_site
   FOREIGN KEY (site_id) REFERENCES silver.dim_site (site_id);
 
--- Orphans: report rows whose site is not in the master list
+-- Orphans: report rows whose site is not in the reference list
 SELECT r.*
 FROM silver.fact_report r
 LEFT ANTI JOIN silver.dim_site s ON r.site_id = s.site_id;
@@ -76,4 +75,4 @@ LEFT ANTI JOIN silver.dim_site s ON r.site_id = s.site_id;
 
 ## When to bend it
 
-A one-off analysis of a single file does not need a master list. The moment a second file has to be matched to the first, it does.
+A one-off analysis of a single file does not need a reference list. The moment a second file has to be matched to the first, it does.

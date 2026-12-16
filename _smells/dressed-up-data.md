@@ -1,12 +1,11 @@
 ---
-title: Report in disguise
+title: Dressed-up data
 plain: A report layout used as a data table
-icon: report-in-disguise
+icon: dressed-up-data
 category: shape
 order: 1
-symptom: The data starts on row 7.
-search: [presentation layout, merged cells, tidy data, multi-level header, fill down, promote headers, semi-structured spreadsheet]
-patterns: [plain-table, one-way-street]
+search: [report in disguise, presentation layout, merged cells, tidy data, multi-level header, fill down, promote headers, semi-structured spreadsheet]
+patterns: [tidy-data, one-way-street]
 ---
 
 ## Signs and symptoms
@@ -63,4 +62,4 @@ filled = raw.withColumn("department", F.last("department", ignorenulls=True).ove
 
 ## When it is fine
 
-In the final product. A formatted table with merged headings is right for a reader, as long as it is produced from a plain table and nobody types into it.
+In the final product. A formatted table with merged headings is right for a reader, as long as it is produced from a tidy table and nobody types into it.

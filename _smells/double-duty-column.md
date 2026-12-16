@@ -4,9 +4,8 @@ plain: One column holding two kinds of information
 icon: double-duty-column
 category: meaning
 order: 12
-symptom: If it starts with an X, it's actually a refund.
 search: [overloaded column, mixed-purpose field, one column one concept, atomic values, column semantics, data profiling, parsing]
-patterns: [plain-table, handshake-agreement]
+patterns: [tidy-data, handshake-agreement]
 ---
 
 ## Signs and symptoms

@@ -4,7 +4,6 @@ plain: The structure or meaning changed without notice
 icon: silent-shift
 category: hazard
 order: 28
-symptom: The partner changed the template again.
 search: [schema drift, unannounced change, schema evolution, breaking change, data contract, schema validation, backward compatibility, column positions]
 patterns: [handshake-agreement, tripwire]
 ---
@@ -48,7 +47,7 @@ Unexpected = List.Difference(Table.ColumnNames(Source), Expected),
 Missing    = List.Difference(Expected, Table.ColumnNames(Source))
 ```
 
-Raise an error when either list is not empty, and check category values against the master list the same way.
+Raise an error when either list is not empty, and check category values against the reference list the same way.
 
 </div>
 

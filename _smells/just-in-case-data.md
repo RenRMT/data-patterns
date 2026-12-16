@@ -4,7 +4,6 @@ plain: Personal data collected, copied and kept without a need
 icon: just-in-case-data
 category: hazard
 order: 31
-symptom: Keep the names in, we might need them.
 search: [data hoarding, identifiers everywhere, data minimisation, purpose limitation, retention policy, pseudonymisation, PII, least privilege, GDPR, data protection impact assessment]
 patterns: [travel-light]
 ---

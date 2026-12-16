@@ -9,7 +9,7 @@ Work through the table from top to bottom. Each smell page explains why it matte
 
 | Look at | If you see | It may be |
 | --- | --- | --- |
-| **The whole sheet** | Titles above the header, merged cells | [Report in disguise]({{ site.baseurl }}/smells/report-in-disguise/) |
+| **The whole sheet** | Titles above the header, merged cells | [Dressed-up data]({{ site.baseurl }}/smells/dressed-up-data/) |
 | | Colours that carry meaning | [Colour code]({{ site.baseurl }}/smells/colour-code/) |
 | | Total rows among the records | [Totals in the crowd]({{ site.baseurl }}/smells/totals-in-the-crowd/) |
 | **The column names** | Months or years as columns | [Calendar columns]({{ site.baseurl }}/smells/calendar-columns/) |

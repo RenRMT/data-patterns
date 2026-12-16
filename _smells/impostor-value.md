@@ -4,7 +4,6 @@ plain: A made-up value standing in for "unknown"
 icon: impostor-value
 category: meaning
 order: 8
-symptom: Just put 9999 if you don't know.
 search: [forced guess, sentinel value, magic value, dummy value, placeholder value, missing data encoding, null handling, required fields, forced response]
 patterns: [handshake-agreement, tripwire]
 ---

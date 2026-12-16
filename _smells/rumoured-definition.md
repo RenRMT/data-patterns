@@ -1,11 +1,10 @@
 ---
-title: Folklore definition
+title: Rumoured definition
 plain: A term everyone uses and nobody has written down
-icon: folklore-definition
+icon: rumoured-definition
 category: process
 order: 25
-symptom: Depends who you ask.
-search: [undocumented definition, competing figures, business glossary, semantic layer, metric definition, data dictionary, metadata management, conformed dimensions, definition drift]
+search: [folklore definition, undocumented definition, competing figures, business glossary, semantic layer, metric definition, data dictionary, metadata management, conformed dimensions, definition drift]
 patterns: [define-once, data-map]
 ---
 

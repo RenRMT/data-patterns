@@ -1,17 +1,16 @@
 ---
-title: Final_v3_FINAL
+title: Version chaos
 plain: Many copies of a file, and no certainty which is current
-icon: final-v3-final
+icon: version-chaos
 category: identity
 order: 21
-symptom: Use the one I e-mailed on Tuesday, not the one on the drive.
-search: [file forking, versions in file names, the circulating workbook, version control, single source of truth, file versioning, version history, merge conflict, co-authoring]
-patterns: [rehearsal-stage, single-home]
+search: [Final_v3_FINAL, file forking, versions in file names, the circulating workbook, version control, single source of truth, file versioning, version history, merge conflict, co-authoring]
+patterns: [rehearsal-stage, single-origin]
 ---
 
 ## Signs and symptoms
 
-- File names contain `v2`, `final`, initials or dates of editing.
+- File names contain `v2`, `final`, initials or dates of editing, as in `Report_Final_v3_FINAL.xlsx`.
 - The same file exists in e-mail, on the shared drive and on desktops.
 - Two people edited different copies on the same day.
 - "Which one is the latest?" is a normal question.

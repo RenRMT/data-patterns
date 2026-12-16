@@ -4,9 +4,8 @@ plain: Meaning stored in formatting
 icon: colour-code
 category: shape
 order: 5
-symptom: Yellow means checked. Or was it green?
 search: [cell comments as data, formatting as data, conditional formatting, status column, metadata in formatting, hierarchical column]
-patterns: [plain-table, data-here-logic-there]
+patterns: [tidy-data, separate-settings]
 ---
 
 ## Signs and symptoms

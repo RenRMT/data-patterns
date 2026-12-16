@@ -4,9 +4,8 @@ plain: Total rows mixed in with detail rows
 icon: totals-in-the-crowd
 category: shape
 order: 6
-symptom: Why does this add up to double?
 search: [mixed grain, grain, subtotal rows, double counting, aggregate vs detail, fact table grain]
-patterns: [grain-statement, plain-table]
+patterns: [grain-statement, tidy-data]
 ---
 
 ## Signs and symptoms

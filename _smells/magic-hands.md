@@ -4,9 +4,8 @@ plain: A manual step in the middle of the process
 icon: magic-hands
 category: process
 order: 22
-symptom: And then someone just fixes the region codes.
 search: [manual step in the middle, paste as values, untracked correction, manual intervention, reproducibility, human in the loop, key person dependency, bus factor, audit trail, mapping table]
-patterns: [push-button-rerun, data-here-logic-there]
+patterns: [push-button-rerun, separate-settings]
 ---
 
 ## Signs and symptoms

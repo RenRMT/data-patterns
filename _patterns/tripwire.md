@@ -5,7 +5,6 @@ icon: tripwire
 group: trust
 order: 11
 tier: 2
-symptom: The donor spotted it.
 question: Are numbers checked and reviewed before they go out?
 search: [data quality checks, four-eyes review, expectations, assertions, data validation, reconciliation, anomaly detection, data observability, peer review]
 ---
@@ -26,7 +25,7 @@ Written checks catch the same errors every time. A second reviewer catches what 
 | Uniqueness | No duplicate IDs at the [grain]({{ site.baseurl }}/patterns/grain-statement/) |
 | Validity | Values fall within allowed ranges and lists |
 | Consistency | Disaggregations sum to the total (female + male = total) |
-| Referential integrity | Every site ID exists in the master list |
+| Referential integrity | Every site ID exists in the reference list |
 | Plausibility | Change against last period is under an agreed threshold, or it is investigated |
 | Reconciliation | Rows and totals out of each layer match what went in, or the difference is explained |
 

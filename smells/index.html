@@ -13,7 +13,7 @@ title: Data smells
   </p>
 </header>
 
-<input class="filter" type="search" data-filter placeholder="Filter by name, symptom or search term" aria-label="Filter smells">
+<input class="filter" type="search" data-filter placeholder="Filter by name or search term" aria-label="Filter smells">
 
 {% for cat in site.data.smell_categories %}
 {% assign items = site.smells | where: "category", cat.id | sort: "order" %}

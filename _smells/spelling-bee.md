@@ -4,9 +4,8 @@ plain: One category spelled many ways
 icon: spelling-bee
 category: meaning
 order: 13
-symptom: Finance, finance, FIN, Fin. and Finance dept are all the same.
 search: [free-text free-for-all, inconsistent categories, data validation, dropdown list, controlled vocabulary, reference data, mapping table, fuzzy matching, trim and clean]
-patterns: [master-list, data-here-logic-there]
+patterns: [reference-list, separate-settings]
 ---
 
 ## Signs and symptoms

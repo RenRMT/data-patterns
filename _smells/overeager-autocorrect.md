@@ -4,9 +4,8 @@ plain: The tool changed your values when it opened the file
 icon: overeager-autocorrect
 category: meaning
 order: 14
-symptom: The postcodes lost their zeros.
 search: [automatic data conversion, leading zeros lost, scientific notation, type inference, 15 significant digits, gene name errors, schema inference]
-patterns: [untouched-original, handshake-agreement]
+patterns: [look-dont-touch, handshake-agreement]
 ---
 
 ## Signs and symptoms

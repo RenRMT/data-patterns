@@ -4,7 +4,6 @@ plain: One empty cell with several possible meanings
 icon: many-faced-blank
 category: meaning
 order: 9
-symptom: Blank means no. I think.
 search: [overloaded null, ambiguous missing value, null semantics, missing data, missingness, not applicable vs unknown, MCAR MAR MNAR, null handling]
 patterns: [handshake-agreement, data-map]
 ---

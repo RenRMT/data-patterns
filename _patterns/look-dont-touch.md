@@ -1,13 +1,12 @@
 ---
-title: Untouched original
+title: Look, don't touch
 plain: Keep what you received, exactly as it arrived
-icon: untouched-original
+icon: look-dont-touch
 group: move
 order: 6
 tier: 1
-symptom: Which version did they actually send?
 question: Are the files you received kept unedited?
-search: [raw layer, landing zone, immutable raw data, bronze layer, append-only, raw vault, ELT, write once read many]
+search: [untouched original, raw layer, landing zone, immutable raw data, bronze layer, append-only, raw vault, ELT, write once read many]
 ---
 
 ## The problem

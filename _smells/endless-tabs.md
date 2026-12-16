@@ -1,12 +1,11 @@
 ---
-title: Tab per month
+title: Endless tabs
 plain: One sheet or file per period, department or partner
-icon: tab-per-month
+icon: endless-tabs
 category: shape
 order: 7
-symptom: Copy last month's tab and clear it out.
-search: [sheet sprawl, data in the tab name, append queries, combine files, union, partitioning, data in file names, schema drift]
-patterns: [plain-table, push-button-rerun]
+search: [tab per month, sheet sprawl, data in the tab name, append queries, combine files, union, partitioning, data in file names, schema drift]
+patterns: [tidy-data, push-button-rerun]
 ---
 
 ## Signs and symptoms
