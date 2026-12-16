@@ -5,7 +5,6 @@ icon: safety-net
 group: care
 order: 15
 tier: 2
-symptom: It was on her laptop.
 question: Is the data backed up, and has a restore been tested?
 search: [backup, shared storage, 3-2-1 backup rule, durability, disaster recovery, restore test, version history, redundancy]
 ---

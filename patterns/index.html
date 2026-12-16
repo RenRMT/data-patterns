@@ -14,7 +14,7 @@ title: Data patterns
   </p>
 </header>
 
-<input class="filter" type="search" data-filter placeholder="Filter by name, symptom or search term" aria-label="Filter patterns">
+<input class="filter" type="search" data-filter placeholder="Filter by name or search term" aria-label="Filter patterns">
 
 {% for g in site.data.pattern_groups %}
 {% assign items = site.patterns | where: "group", g.id | sort: "order" %}

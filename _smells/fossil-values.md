@@ -4,9 +4,8 @@ plain: A calculated result stored without its ingredients or a refresh
 icon: fossil-values
 category: hazard
 order: 27
-symptom: The total was right when I typed it.
 search: [asking for the answer, derived data, stale aggregates, stale pivot table, atomic data, disaggregation, computed column, materialised view, cache invalidation, denormalisation]
-patterns: [data-here-logic-there, push-button-rerun]
+patterns: [separate-settings, push-button-rerun]
 ---
 
 ## Signs and symptoms

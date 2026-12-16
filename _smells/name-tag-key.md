@@ -4,9 +4,8 @@ plain: Records identified by a name, a code or another detail that can change
 icon: name-tag-key
 category: identity
 order: 16
-symptom: She got married, so now she's in there twice.
 search: [key with a backstory, smart key, composite code, natural key, surrogate key, primary key, unique identifier, UUID, entity resolution]
-patterns: [master-list]
+patterns: [reference-list]
 ---
 
 ## Signs and symptoms
@@ -25,7 +24,7 @@ Names and phone numbers are also personal data, which then gets copied into ever
 
 ## Treatment
 
-Give each record a meaningless ID, assigned once and never changed or reused. Names, e-mail, country and department become ordinary columns in the master list, free to change.
+Give each record a meaningless ID, assigned once and never changed or reused. Names, e-mail, country and department become ordinary columns in the reference list, free to change.
 
 An existing code with meaning built in can stay as a label that people recognise. Stop deriving anything from it.
 
@@ -43,7 +42,7 @@ To retire a code with meaning built in, split it once with *Data > Text to Colum
 
 <div class="stack" data-stack="powerbi" markdown="1">
 
-Do not create the key in the report: `Table.AddIndexColumn` hands out different numbers when the source order changes, so it is only safe for a single refresh. The ID has to come from the source or from a maintained master list. Test it:
+Do not create the key in the report: `Table.AddIndexColumn` hands out different numbers when the source order changes, so it is only safe for a single refresh. The ID has to come from the source or from a maintained reference list. Test it:
 
 ```
 IsUnique = Table.IsDistinct(People, {"person_id"})

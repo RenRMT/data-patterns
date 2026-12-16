@@ -5,7 +5,6 @@ icon: travel-light
 group: care
 order: 16
 tier: 3
-symptom: Who has a copy of the beneficiary list?
 question: Are personal identifiers kept apart from analysis data, with a date for deletion?
 search: [need to know, data protection by design, data minimisation, least privilege, pseudonymisation, retention policy, row-level security, column masking, GDPR, statistical disclosure control]
 ---

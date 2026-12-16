@@ -5,7 +5,6 @@ icon: grain-statement
 group: structure
 order: 2
 tier: 2
-symptom: Why does this add up to 140%?
 question: Can everyone on the team say what one row represents?
 search: [level of detail, unit of observation, grain, granularity, fact table grain, unit of analysis, fan-out join, cardinality]
 ---
@@ -48,7 +47,7 @@ The result is the number of rows that break the grain. It should be 0.
 
 <div class="stack" data-stack="powerbi" markdown="1">
 
-Each fact table sits at one grain. Relationships run from the "one" side of a master list to the "many" side of the fact, and totals are calculated by measures, never stored as rows.
+Each fact table sits at one grain. Relationships run from the "one" side of a reference list to the "many" side of the fact, and totals are calculated by measures, never stored as rows.
 
 ```
 // A check query: rows that appear more than once at the stated grain

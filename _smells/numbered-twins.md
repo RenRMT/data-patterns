@@ -4,9 +4,8 @@ plain: The same column repeated with a number
 icon: numbered-twins
 category: shape
 order: 4
-symptom: What do we do with the fourth phone number?
 search: [repeating groups, first normal form, one-to-many relationship, child table, unpivot]
-patterns: [plain-table, grain-statement]
+patterns: [tidy-data, grain-statement]
 ---
 
 ## Signs and symptoms

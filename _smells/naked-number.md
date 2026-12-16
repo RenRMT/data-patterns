@@ -4,7 +4,6 @@ plain: A number or time without its unit, basis or time zone
 icon: naked-number
 category: meaning
 order: 11
-symptom: Is that in thousands?
 search: [which clock, missing unit, units of measure, currency conversion, column naming convention, data dictionary, ambiguous timestamp, time zone, UTC, daylight saving time]
 patterns: [data-map, define-once]
 ---

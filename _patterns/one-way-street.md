@@ -5,7 +5,6 @@ icon: one-way-street
 group: move
 order: 7
 tier: 2
-symptom: Don't touch that tab.
 question: Are received, clean and reporting data kept apart?
 search: [layered architecture, received / clean / reporting, medallion architecture, bronze silver gold, staging layer, data mart, directed acyclic graph, separation of concerns]
 ---
@@ -22,8 +21,8 @@ Separate the work into three layers. Each reads from the one before and never wr
 
 | Layer | Holds | Rule |
 | --- | --- | --- |
-| Received | The [untouched original]({{ site.baseurl }}/patterns/untouched-original/): data exactly as it arrived | Nobody edits here |
-| Clean | Standardised, checked, joined to master lists | Nobody types here; it is rebuilt from received |
+| Received | The original, kept under [Look, don't touch]({{ site.baseurl }}/patterns/look-dont-touch/): data exactly as it arrived | Nobody edits here |
+| Clean | Standardised, checked, joined to reference lists | Nobody types here; it is rebuilt from received |
 | Reporting | Agreed indicators, shaped for one use | Nobody stores data here |
 
 A wrong number can then be traced to the source, the cleaning or the indicator logic. Several reports can share one clean dataset instead of each cleaning their own.

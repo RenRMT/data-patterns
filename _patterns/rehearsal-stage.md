@@ -5,7 +5,6 @@ icon: rehearsal-stage
 group: trust
 order: 13
 tier: 3
-symptom: FINAL_v3_edited.xlsx
 question: Are changes made on a copy and released only after testing?
 search: [working copy, test before release, version control, git, dev test prod environments, deployment pipeline, CI/CD, pull request, code review, change log, rollback]
 ---

@@ -5,7 +5,6 @@ icon: define-once
 group: structure
 order: 4
 tier: 3
-symptom: Which number is right?
 question: Does each indicator have one written definition and one place where it is calculated?
 search: [single source of truth for metrics, semantic layer, metrics layer, measures, business glossary, KPI definition, conformed metrics, gold layer]
 ---

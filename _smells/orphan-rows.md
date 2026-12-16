@@ -4,9 +4,8 @@ plain: References to things that do not exist
 icon: orphan-rows
 category: identity
 order: 19
-symptom: Some rows just drop out of the report.
 search: [broken references, dangling codes, referential integrity, foreign key, orphan records, anti join, inner join data loss, unknown member]
-patterns: [master-list, tripwire]
+patterns: [reference-list, tripwire]
 ---
 
 ## Signs and symptoms
@@ -22,7 +21,7 @@ Orphans disappear without an error. A join that only keeps matches drops them, a
 
 ## Treatment
 
-Check on every load that each reference exists in its master list, and list the ones that do not. Then decide per case: add the missing entry to the master list, correct the reference, or assign it to an explicit "unknown" entry so the row still counts.
+Check on every load that each ID or code exists in its reference list, and list the ones that do not. Then decide per case: add the missing entry to the reference list, correct the reference, or assign it to an explicit "unknown" entry so the row still counts.
 
 ## Code Examples
 
@@ -34,7 +33,7 @@ Check on every load that each reference exists in its master list, and list the 
 =SUMPRODUCT(--(COUNTIF(Sites[site_id], Reports[site_id]) = 0))
 ```
 
-That counts the orphans; it should be 0. Find them with a helper column `=COUNTIF(Sites[site_id], [@site_id]) = 0` and a filter. Prevent them with a dropdown fed by the master list.
+That counts the orphans; it should be 0. Find them with a helper column `=COUNTIF(Sites[site_id], [@site_id]) = 0` and a filter. Prevent them with a dropdown fed by the reference list.
 
 </div>
 
@@ -63,4 +62,4 @@ Foreign key constraints in Unity Catalog are not enforced, so this query is the 
 
 ## When it is fine
 
-Briefly, when facts arrive before their master data. Park them under an "unknown" entry and resolve them when the master list catches up.
+Briefly, when facts arrive before their reference data. Park them under an "unknown" entry and resolve them when the reference list catches up.

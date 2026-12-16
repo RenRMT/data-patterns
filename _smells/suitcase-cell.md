@@ -4,9 +4,8 @@ plain: Several values packed into one cell
 icon: suitcase-cell
 category: shape
 order: 3
-symptom: Just put them all in, separated by commas.
 search: [multi-valued cell, delimited list in a field, first normal form, atomic values, multi-valued attribute, split column, explode, one-to-many]
-patterns: [plain-table, grain-statement]
+patterns: [tidy-data, grain-statement]
 ---
 
 ## Signs and symptoms

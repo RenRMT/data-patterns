@@ -1,13 +1,13 @@
 ---
-title: Data here, logic there
-plain: Keep data and logic apart
-icon: data-here-logic-there
+title: Separate settings
+redirect_from: /patterns/data-here-logic-there/
+plain: Keep rates, mappings and corrections in their own tables
+icon: separate-settings
 group: move
 order: 9
 tier: 3
-symptom: Yellow means corrected.
-question: Are data tables free of formulas and manual fixes?
-search: [corrections log, mapping table, separation of data and code, configuration as data, lookup table, audit trail, parameter table, magic numbers]
+question: Are rates, mappings and corrections kept in their own tables?
+search: ["data here, logic there", corrections log, mapping table, separation of data and code, configuration as data, lookup table, audit trail, parameter table, magic numbers]
 ---
 
 ## The problem
@@ -16,12 +16,14 @@ Formulas, hardcoded numbers and manual corrections are mixed into the data. A fo
 
 ## The pattern
 
+Anything you might need to change later, such as a rate, a threshold or a mapping, is a setting. Keep it in its own table, not inside a formula. When a rate changes, you update the table and leave the formulas alone.
+
 Data tables hold values only. Everything else gets its own visible place:
 
 - **Calculations** live on a separate tab, query or script.
 - **Constants** (a VAT rate, a threshold, a conversion factor) live in one parameters table with a name, a value, a unit and a date.
 - **Mappings** ("FIN", "Fin." and "Finance dept" all mean Finance) live in a mapping table, not in nested IFs.
-- **Corrections** are rows in a corrections log, applied during processing.
+- **Corrections** are not settings, but they get the same treatment: rows in a corrections log, applied during processing.
 
 A corrections log has these columns: record ID, field, original value, corrected value, reason, corrected by, date.
 

@@ -13,6 +13,10 @@ baseurl: "/data-patterns"
 
 permalink: pretty
 
+# Keeps links to renamed pages working (redirect_from in the front matter).
+plugins:
+  - jekyll-redirect-from
+
 markdown: kramdown
 kramdown:
   input: GFM
